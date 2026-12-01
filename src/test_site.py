@@ -58,8 +58,9 @@ for u, h in pages.items():
 for bad in ("services-prices", "services-clients", "restaurants-waiter", "restaurants-addons", "features-online"):
     assert not any(bad in h for h in pages.values()), "a screen in Spanish or pesos, or one that names Meta, is not on the site: " + bad
 # Platata Processing is Platata: one partner, the root, no copies (Monti, 1 Dec 2026)
-assert [p["slug"] for p in partners] == ["platata"] and partners[0]["root"] and partners[0]["door"] == "download" and partners[0]["portal"] == "Platata Processing"
-assert not any(u.startswith("/preview/p/") for u in pages), "no partner copies until there is another partner"
+assert [p["slug"] for p in partners] == ["platata", "example"] and partners[0]["root"] and partners[0]["door"] == "download" and partners[0]["portal"] == "Platata Processing"
+assert partners[1]["demo"] is True and partners[1]["door"] == "apply", "example is the pretend partner every partner follows (Monti, 1 Dec 2026)"
+assert sorted({u.split("/")[3] for u in pages if u.startswith("/preview/p/")}) == ["example"], "the only partner copy is example's"
 # ...but the copy for another partner still works: built into a scratch folder, never published
 import shutil, tempfile
 sys.path.insert(0, os.path.join(HERE, "src"))
