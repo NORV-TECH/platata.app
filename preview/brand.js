@@ -1,0 +1,61 @@
+/* Which partner's copy of the website is this? (WEBSITE-ONE-1, Monti 1 Dec 2026: "It has to become one website on the Firebase";
+   "one website rules them all, even for our partners ... powered by ... the only difference".)
+   ONE set of pages. On platata.app they are Platata's: Download, no "powered by". On <name>.platata.app they are that partner's copy:
+   the partner is read from the database (GET /api/brand?site=<name>, Platata_partners), and the page shows "powered by <name>", its
+   phone and help line, and Apply instead of Download. No partner list lives in the website.
+   On a preview address (Firebase's *.web.app, or this computer) ?partner=<name> shows that partner's copy; ?partner= clears it.
+   Loaded in <head> on purpose: on a partner's address the Download button is hidden before the first paint, never flashed. */
+(function () {
+  "use strict";
+  var RESERVED = { www: 1, partners: 1, api: 1, app: 1, shops: 1, store: 1, hq: 1, admin: 1, mail: 1, help: 1, status: 1, docs: 1, dev: 1, preview: 1, platata: 1 };
+  var NAME = /^[a-z0-9]([a-z0-9-]{0,28}[a-z0-9])?$/;
+  var KEY = "platataPartner";
+
+  function ok(s) { return !!s && NAME.test(s) && !RESERVED[s]; }
+
+  /** The partner's site name for this address, or null for Platata itself. `stored` is the preview choice kept for the visit. */
+  function siteFor(host, search, stored) {
+    host = String(host || "").toLowerCase();
+    var m = /^([a-z0-9-]+)\.platata\.app$/.exec(host);
+    if (m) return ok(m[1]) ? m[1] : null;
+    if (!(/\.web\.app$/.test(host) || /\.firebaseapp\.com$/.test(host) || host === "localhost" || host === "127.0.0.1")) return null;
+    var q = /[?&]partner=([^&#]*)/.exec(search || "");
+    var s = q ? decodeURIComponent(q[1]).toLowerCase() : (stored || "");
+    return ok(s) ? s : null;
+  }
+
+  function each(doc, sel, fn) { var list = doc.querySelectorAll(sel); for (var i = 0; i < list.length; i++) fn(list[i]); }
+
+  /** Turn Platata's page into the partner's copy. */
+  function fill(doc, b) {
+    var name = String(b.name || "");
+    each(doc, '[data-door="download"],[data-root-only]', function (e) { e.hidden = true; });
+    each(doc, '[data-door="apply"]', function (e) { e.hidden = false; });
+    each(doc, '[data-brand="powered"]', function (e) { e.textContent = "powered by " + name; e.hidden = false; });
+    each(doc, '[data-brand="with"]', function (e) { e.textContent = ", with " + name; e.hidden = false; });
+    each(doc, '[data-brand="name"]', function (e) { e.textContent = name; });
+    var help = [b.phone, b.help].filter(function (x) { return !!x; }).join(" · ");
+    each(doc, '[data-brand="help"]', function (e) { e.textContent = help; e.hidden = !help; });
+  }
+
+  if (typeof window !== "undefined") window.PlatataBrand = { siteFor: siteFor, fill: fill };
+  if (typeof document === "undefined" || typeof location === "undefined") return;
+
+  var stored = "";
+  try {
+    stored = sessionStorage.getItem(KEY) || "";
+    var q = /[?&]partner=([^&#]*)/.exec(location.search);
+    if (q) { stored = decodeURIComponent(q[1]).toLowerCase(); if (ok(stored)) sessionStorage.setItem(KEY, stored); else sessionStorage.removeItem(KEY); }
+  } catch (e) {}
+  var site = siteFor(location.hostname, location.search, stored);
+  if (!site) return;
+
+  var root = document.documentElement;
+  root.classList.add("partner-host");
+  function done() { root.classList.remove("partner-host"); }
+  function whenReady(fn) { if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", fn); else fn(); }
+  fetch("/api/brand?site=" + encodeURIComponent(site))
+    .then(function (r) { return r.ok ? r.json() : null; })
+    .then(function (b) { whenReady(function () { if (b && b.name) fill(document, b); done(); }); },
+          function () { whenReady(done); });
+})();

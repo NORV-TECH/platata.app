@@ -3,10 +3,11 @@
 # be very simple and explain to them why they should use Platata ... we should let them drill down"). And: "our website is their website
 # ... we should simplify it so we are essentially a partner."
 #
-# ONE website for everyone: every site is a partner in src/data/partners.json. Platata is partner #1 (root: true, door "download"): its
-# pages are /preview/... . Every other partner gets the same pages at /preview/p/<slug>/..., with "powered by <name>" under the logo and
-# an Apply door instead of Download. The words come from src/data/catalog.json, the app's own data (ready menus per restaurant kind, ready
-# service lists per trade). Nothing else differs.
+# ONE website for everyone (WEBSITE-ONE-1, Monti 1 Dec 2026: "It has to become one website on the Firebase"). These are Platata's
+# pages; Platata IS Platata Processing, so they carry Download and no "powered by". A partner's copy is the SAME pages at
+# <name>.platata.app: src/brand.js reads the partner from the database (GET /api/brand, Platata_partners) and shows "powered by <name>"
+# and Apply instead of Download. No partner list lives here. The words come from src/data/catalog.json, the app's own data (ready menus
+# per restaurant kind, ready service lists per trade). Hosted on Firebase (firebase.json, site platata-web).
 #
 # Behind "Coming soon": platata.app/ stays the coming-soon page; this builds platata.app/preview/ (noindex, and robots.txt keeps search
 # engines out). Moving it to the front later is one step.
@@ -19,7 +20,6 @@ OUT = os.path.join(HERE, "preview")
 DATA = os.path.join(HERE, "src", "data")
 BASE = "/preview"
 CATALOG = json.load(io.open(os.path.join(DATA, "catalog.json"), encoding="utf-8"))["types"]
-PARTNERS = json.load(io.open(os.path.join(DATA, "partners.json"), encoding="utf-8"))["partners"]
 PLAY = "https://play.google.com/store/apps/details?id=tata.fijando.su.plata"
 
 TYPE = {  # the four business types: the word for one business, a short line, the three real screens, the features worth showing
@@ -59,37 +59,32 @@ def plural(n, one, many):
 
 
 class Site:
-    """One partner's copy of the website."""
-    def __init__(self, p):
-        self.p = p
-        self.root = BASE if p.get("root") else BASE + "/p/" + p["slug"]
+    """The website: Platata's pages, which every partner's address also shows (brand.js fills in the partner)."""
+    def __init__(self):
+        self.root = BASE
 
     def url(self, *parts):
         return self.root + "/" + "".join(x + "/" for x in parts)
 
     def door(self):
-        if self.p.get("door") == "apply":
-            return '<a class="btn" href="%s">Apply</a>' % self.url("apply")
-        return '<a class="btn" href="%s">Download the app</a>' % self.url("download")
+        # Platata's door is Download; on a partner's address brand.js hides it and shows Apply
+        return ('<a class="btn" data-door="download" href="%s">Download the app</a><a class="btn" data-door="apply" href="%s" hidden>Apply</a>'
+                % (self.url("download"), self.url("apply")))
 
     def page(self, path, title, desc, body, crumbs=()):
-        p = self.p
-        powered = '<small>powered by %s</small>' % e(p["name"]) if not p.get("root") else ""
+        powered = '<small data-brand="powered" hidden></small>'
         nav = "".join('<a href="%s">%s</a>' % (self.url(k), e(TYPE[k]["title"])) for k in TYPE)
-        if p.get("root"):
-            nav += '<a href="%s">Partners</a>' % self.url("partners")
+        nav += '<a data-root-only href="%s">Partners</a>' % self.url("partners")
         cr = ""
         if crumbs:
             cr = '<nav class="crumbs" aria-label="Where you are"><a href="%s">Home</a>%s</nav>' % (self.root + "/", "".join(
                 ' <span aria-hidden="true">›</span> ' + ('<a href="%s">%s</a>' % (u, e(n)) if u else '<span>%s</span>' % e(n)) for n, u in crumbs))
-        help_line = ""
-        if not p.get("root") and (p.get("phone") or p.get("help")):
-            help_line = "<span>%s</span>" % " · ".join(e(x) for x in (p.get("phone"), p.get("help")) if x)
+        help_line = '<span data-brand="help" hidden></span>'
         doc = TEMPLATE
         for k, v in dict(title=e(title), desc=e(desc), home=self.root + "/", logo_extra=powered, nav=nav, door=self.door(), crumbs=cr,
-                         body=body, name=e(p["name"]), help=help_line, privacy="/en/privacy/").items():
+                         body=body, name='<span data-brand="name">Platata</span>', help=help_line, privacy="/en/privacy/", base=BASE).items():
             doc = doc.replace("@@%s@@" % k, v)
-        f = os.path.join(OUT, *self.root[len(BASE):].strip("/").split("/"), *path, "index.html") if self.root != BASE else os.path.join(OUT, *path, "index.html")
+        f = os.path.join(OUT, *path, "index.html")
         os.makedirs(os.path.dirname(f), exist_ok=True)
         io.open(f, "w", encoding="utf-8", newline="\n").write(doc)
 
@@ -108,19 +103,20 @@ class Site:
             for n, d, u in items)
 
     def cta(self, line):
-        what = "Apply, and once you're approved, download Platata and start." if self.p.get("door") == "apply" else "Download Platata and start today."
-        return '<section class="cta"><div><h2>%s</h2><p>%s</p></div>%s</section>' % (e(line), e(what), self.door())
+        what = ('<span data-door="download">Download Platata and start today.</span>'
+                '<span data-door="apply" hidden>Apply, and once you\'re approved, download Platata and start.</span>')
+        return '<section class="cta"><div><h2>%s</h2><p>%s</p></div>%s</section>' % (e(line), what, self.door())
 
     def features_link(self, tk):
         return '<p class="more"><a href="%s">See every feature for %s ›</a></p>' % (self.url(tk, "features"), e(TYPE[tk]["title"].lower()))
 
     # ── the pages ───────────────────────────────────────────────────────────────────
     def home(self):
-        lead = "Run your business from your phone." if self.p.get("root") else "Run your business from your phone, with %s." % self.p["name"]
+        lead = 'Run your business from your phone<span data-brand="with" hidden></span>.'
         body = ('<section class="hero"><div class="left"><h1>%s</h1><p class="say">The register on your counter. The business in your pocket.</p>'
                 '<div class="row">%s</div></div><div class="stage" aria-hidden="true"><div class="reg"><img src="/img/coming/register.webp" alt=""></div>'
                 '<div class="ph"><img class="light" src="/img/coming/workspace-light.webp" alt=""><img class="dark" src="/img/coming/workspace-dark.webp" alt=""></div></div></section>'
-                % (e(lead), self.door()))
+                % (lead, self.door()))
         body += '<h2 class="sec">What kind of business is yours?</h2>' + self.cards([(TYPE[k]["title"], TYPE[k]["line"], self.url(k)) for k in TYPE])
         body += self.why("business") + self.cta("Start your business on Platata.")
         self.page([], "Platata", "Run your business from your phone.", body)
@@ -183,7 +179,8 @@ class Site:
         self.page(["download"], "Get Platata", "Download Platata.", body, [("Get Platata", None)])
 
     def apply(self):
-        p = self.p
+        # only a partner's address links here; the partner's name is filled in by brand.js
+        who = '<span data-brand="name">your card company</span>'
         fields = "".join('<label class="field"><span>%s</span><input type="%s" name="%s" autocomplete="%s"></label>' % (e(a), t, n, ac) for a, t, n, ac in (
             ("Business name", "text", "business", "organization"), ("Your name", "text", "name", "name"), ("Mobile", "tel", "mobile", "tel"),
             ("Email", "email", "email", "email"), ("Card sales a month (about)", "text", "volume", "off")))
@@ -191,8 +188,8 @@ class Site:
                 'download Platata, type the code, and take cards on your phone.</p></div></section>'
                 '<form class="apply" onsubmit="return false"><label class="field"><span>Your business</span><select name="type">%s</select></label>%s'
                 '<button class="btn" type="submit" disabled>Send application</button><p class="note">Applications open when %s goes live.</p></form>'
-                % (e(p["name"]), e(p["name"]), "".join('<option>%s</option>' % e(TYPE[k]["title"]) for k in TYPE), fields, e(p["name"])))
-        self.page(["apply"], "Apply with " + p["name"], "Apply for card payments.", body, [("Apply", None)])
+                % (who, who, "".join('<option>%s</option>' % e(TYPE[k]["title"]) for k in TYPE), fields, who))
+        self.page(["apply"], "Apply", "Apply for card payments.", body, [("Apply", None)])
 
     def partners(self):
         body = ('<section class="top"><div><h1>Platata for card companies</h1><p class="say">Your own copy of this website, with "powered by" you. '
@@ -211,23 +208,20 @@ class Site:
                 self.kind_page(t, k)
                 for x in k["s"]:
                     self.sub_page(t, k, x)
-        if self.p.get("root"):
-            self.download(); self.partners()
-        else:
-            self.apply()
+        self.download(); self.partners(); self.apply()
+        shutil.copyfile(os.path.join(HERE, "src", "brand.js"), os.path.join(OUT, "brand.js"))
 
 
 TEMPLATE = io.open(os.path.join(HERE, "src", "page.html"), encoding="utf-8").read()
 
 
-def build(out=OUT, partners=None):
+def build(out=OUT):
     global OUT
     OUT = out
     for d in os.listdir(out) if os.path.isdir(out) else []:
         if d != "img":
             shutil.rmtree(os.path.join(out, d)) if os.path.isdir(os.path.join(out, d)) else os.remove(os.path.join(out, d))
-    for p in (partners if partners is not None else PARTNERS):
-        Site(p).build()
+    Site().build()
 
 
 if __name__ == "__main__":

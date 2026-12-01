@@ -15,6 +15,7 @@
   (function () { var d = document.documentElement, m = null; try { m = localStorage.getItem("platataTheme"); } catch (e) {}
     d.dataset.theme = m || (window.matchMedia && matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light"); })();
 </script>
+<script src="@@base@@/brand.js"></script>
 <style>
 /* The Platata website (1 Dec 2026). Built by src/build.py; never edit a built page. Design C's Mona Sans and colours, as the coming-soon page.
    Layout: one column of sections up to 1180px; cards wrap from four across to one on a phone. */
@@ -28,6 +29,9 @@
   --bg: #0C0C0D; --card: #18181A; --ink: #F1F0EC; --ink2: #9D9A94; --line: #2A2A2C; --soft: #222224; --bezel: #2A2B2F; --shadow: rgba(0,0,0,.6);
 }
 * { box-sizing: border-box; }
+[hidden] { display: none !important; }
+/* a partner's address: Platata's own door stays hidden until brand.js has the partner (never a flash of Download) */
+.partner-host [data-door="download"], .partner-host [data-root-only] { visibility: hidden; }
 html, body { margin: 0; background: var(--bg); }
 body { color: var(--ink); font-family: var(--f); font-size: 16px; line-height: 1.45; -webkit-font-smoothing: antialiased; }
 a { color: inherit; }
