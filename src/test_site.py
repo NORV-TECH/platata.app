@@ -57,4 +57,20 @@ for u, h in pages.items():
             assert os.path.exists(os.path.join(HERE, href.strip("/"))), (u, href)
 for bad in ("services-prices", "services-clients", "restaurants-waiter", "restaurants-addons", "features-online"):
     assert not any(bad in h for h in pages.values()), "a screen in Spanish or pesos, or one that names Meta, is not on the site: " + bad
+# Platata Processing is Platata: one partner, the root, no copies (Monti, 1 Dec 2026)
+assert [p["slug"] for p in partners] == ["platata"] and partners[0]["root"] and partners[0]["door"] == "download" and partners[0]["portal"] == "Platata Processing"
+assert not any(u.startswith("/preview/p/") for u in pages), "no partner copies until there is another partner"
+# ...but the copy for another partner still works: built into a scratch folder, never published
+import shutil, tempfile
+sys.path.insert(0, os.path.join(HERE, "src"))
+import build as B
+tmp = tempfile.mkdtemp()
+try:
+    os.makedirs(os.path.join(tmp, "img"))
+    B.build(tmp, [{"slug": "northline", "name": "Northline Payments", "door": "apply", "phone": "(888) 555-0110", "help": ""}])
+    h = io.open(os.path.join(tmp, "p", "northline", "services", "beauty", "barberia", "index.html"), encoding="utf-8").read()
+    assert "<small>powered by Northline Payments" in h and ">Apply<" in h and ">Download the app<" not in h and "(888) 555-0110" in h
+    assert os.path.exists(os.path.join(tmp, "p", "northline", "apply", "index.html"))
+finally:
+    shutil.rmtree(tmp, ignore_errors=True)
 print("SITE-TESTS OK: %d pages, %d partners" % (len(pages), len(partners)))

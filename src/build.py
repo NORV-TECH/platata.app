@@ -220,13 +220,13 @@ class Site:
 TEMPLATE = io.open(os.path.join(HERE, "src", "page.html"), encoding="utf-8").read()
 
 
-def build(out=OUT):
+def build(out=OUT, partners=None):
     global OUT
     OUT = out
     for d in os.listdir(out) if os.path.isdir(out) else []:
         if d != "img":
             shutil.rmtree(os.path.join(out, d)) if os.path.isdir(os.path.join(out, d)) else os.remove(os.path.join(out, d))
-    for p in PARTNERS:
+    for p in (partners if partners is not None else PARTNERS):
         Site(p).build()
 
 
