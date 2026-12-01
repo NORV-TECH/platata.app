@@ -1,0 +1,7 @@
+{
+ "note": "Every site is a partner (Monti, 1 Dec 2026: 'we should simplify it so we are essentially a partner'). Platata is partner #1: root true, door download. A partner's site is the same pages at /preview/p/<slug>/ with 'powered by' and an Apply door. HQ creates partners; this list is copied from there.",
+ "partners": [
+  {"slug": "platata", "name": "Platata", "root": true, "door": "download"},
+  {"slug": "platataprocessing", "name": "Platata Processing", "door": "apply", "phone": "", "help": ""}
+ ]
+}

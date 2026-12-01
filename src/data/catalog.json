@@ -1,0 +1,4017 @@
+{
+"made": "from the app's own data (assets/catalog/_index.json, assets/catalogo_investigado_us), 1 Dec 2026",
+"types": [
+{
+"k": "restaurants",
+"n": "Restaurants",
+"s": [
+{
+"k": "arepas-empanadas-and-pupusas",
+"n": "Arepas, Empanadas, Pupusas, Tamales & Savory Pastries",
+"s": [
+{
+"k": "areperia-venezolana",
+"n": "Venezuelan arepa & cachapa bar",
+"d": "Stuffed Venezuelan corn pockets, sweet-corn cachapas with soft cheese and tequeños.",
+"c": [
+"VE",
+"CO",
+"US",
+"PE",
+"CL",
+"EC",
+"PA",
+"AR",
+"BR",
+"DO",
+"CA"
+]
+},
+{
+"k": "areperia-colombiana",
+"n": "Colombian arepa stand",
+"d": "Grilled corn arepas topped or stuffed with cheese, shredded meats, hogao and quail eggs.",
+"c": [
+"CO",
+"EC",
+"PA",
+"US"
+]
+},
+{
+"k": "empanaderia-argentina-uruguaya",
+"n": "Argentine & Uruguayan empanada house",
+"d": "Baked or fried wheat-dough empanadas sold individually, by half-dozen or full dozen.",
+"c": [
+"AR",
+"UY",
+"PY",
+"CL",
+"BR",
+"US",
+"CO",
+"MX",
+"CA"
+]
+},
+{
+"k": "empanadas-y-fritos-andinos",
+"n": "Andean corn empanadas & fried snacks stand",
+"d": "Crispy yellow-corn empanadas with ají salsa, stuffed potato balls, yuca fritters and plantains.",
+"c": [
+"CO",
+"EC",
+"VE",
+"PA",
+"PE"
+]
+},
+{
+"k": "empanaderia-chilena-y-boliviana",
+"n": "Chilean empanada & Bolivian salteña shop",
+"d": "Large baked beef-and-onion pino empanadas, fried cheese-seafood empanadas and juicy salteñas.",
+"c": [
+"CL",
+"BO",
+"PE",
+"AR"
+]
+},
+{
+"k": "pupuseria-centroamericana",
+"n": "Salvadoran & Central American pupusería",
+"d": "Griddled stuffed corn or rice tortillas served with pickled cabbage curtido and warm salsa.",
+"c": [
+"SV",
+"HN",
+"GT",
+"NI",
+"CR",
+"US",
+"CA",
+"PA"
+]
+},
+{
+"k": "pastelaria-e-casa-de-salgados-br",
+"n": "Brazilian pastelaria & salgados shop",
+"d": "Crisp fried Brazilian pastéis with sugarcane juice, chicken coxinhas and party snack boxes.",
+"c": [
+"BR",
+"US",
+"PY"
+]
+},
+{
+"k": "tabuleiro-de-acaraje-baiano",
+"n": "Bahian acarajé & street food stand",
+"d": "Black-eyed pea fritters fried in dendê palm oil, stuffed with vatapá, caruru and dried shrimp.",
+"c": [
+"BR"
+]
+},
+{
+"k": "tamaleria-and-atole-shop",
+"n": "Tamalería & atole shop",
+"d": "Corn-husk and banana-leaf tamales, tamal sandwiches, sweet-corn humitas and hot atole.",
+"c": [
+"MX",
+"GT",
+"SV",
+"HN",
+"NI",
+"CR",
+"CO",
+"PE",
+"EC",
+"US"
+]
+}
+],
+"items": 329,
+"categories": 40,
+"combos": 64
+},
+{
+"k": "bakeries-and-panaderias",
+"n": "Bakeries",
+"s": [
+{
+"k": "artisan-bakery-and-patisserie",
+"n": "Artisan bakery and French patisserie",
+"d": "Croissants, baguettes, sourdough, French pastries, quiches and specialty coffee",
+"c": [
+"CO",
+"MX",
+"BR",
+"US",
+"PE",
+"CL",
+"AR",
+"EC",
+"PA",
+"CA",
+"GT",
+"CR",
+"SV",
+"HN",
+"NI",
+"VE",
+"BO",
+"PY",
+"UY",
+"DO",
+"PR"
+]
+},
+{
+"k": "donut-and-cinnamon-roll-shop",
+"n": "Donut, churro and cinnamon roll shop",
+"d": "Fresh donuts, churros and cinnamon rolls, with coffee, hot chocolate and a few breakfast sandwiches.",
+"c": [
+"US",
+"CA",
+"MX",
+"CO",
+"PE",
+"CL",
+"BR",
+"EC",
+"PA",
+"GT",
+"CR",
+"DO",
+"HN",
+"VE",
+"AR"
+]
+},
+{
+"k": "padaria-brasileira",
+"n": "Brazilian padaria",
+"d": "French rolls by the kilo, griddled bread, cheese bread, cold cuts and sweets",
+"c": [
+"BR"
+]
+},
+{
+"k": "panaderia-colombiana-y-andina",
+"n": "Colombian and Andean panadería",
+"d": "Andean neighborhood panadería: pan de bono, almojábana, pastries and empanadas, with coffee or hot chocolate for the afternoon snack.",
+"c": [
+"CO",
+"EC",
+"VE",
+"PE",
+"BO",
+"PA"
+]
+},
+{
+"k": "panaderia-mexicana-y-centroamericana",
+"n": "Mexican and Central American panadería",
+"d": "Pan dulce, bolillos, tres leches, seasonal breads, tortas and tamales, with coffee and atole.",
+"c": [
+"MX",
+"GT",
+"SV",
+"HN",
+"NI",
+"CR",
+"US"
+]
+},
+{
+"k": "panaderia-y-confiteria-rioplatense-chilena",
+"n": "Southern Cone bakery and confitería",
+"d": "Medialunas and facturas, miga sandwiches, marraqueta and hallulla, chipá and cakes, with coffee.",
+"c": [
+"AR",
+"UY",
+"CL",
+"PY"
+]
+},
+{
+"k": "soft-pretzel-shop",
+"n": "Soft pretzel shop",
+"d": "Hand-rolled soft pretzels, pretzel bites and pretzel dogs with dips, plus lemonade and frozen drinks; Philly-style pretzels by the dozen and party trays.",
+"c": [
+"US",
+"CA"
+]
+}
+],
+"items": 426,
+"categories": 39,
+"combos": 33
+},
+{
+"k": "bars-cantinas-and-botequins",
+"n": "Bars, cantinas and gastropubs",
+"s": [
+{
+"k": "boteco-e-choperia-brasileira",
+"n": "Brazilian boteco and choperia",
+"d": "Portions, bolinhos and ice-cold draft beer: the Brazilian neighborhood bar",
+"c": [
+"BR"
+]
+},
+{
+"k": "cantina-y-cerveceria-mexicana",
+"n": "Mexican cantina and botanero bar",
+"d": "Mexican bar of botanas, tacos, soups, micheladas, beer buckets, tequila and mezcal.",
+"c": [
+"MX",
+"US",
+"GT",
+"CO",
+"CR"
+]
+},
+{
+"k": "cerveceria-artesanal-y-gastropub",
+"n": "Craft brewery taproom and gastropub",
+"d": "Craft beer on tap with loaded fries, burgers, pizzas and cocktails",
+"c": [
+"CO",
+"MX",
+"BR",
+"US",
+"PE",
+"CL",
+"AR",
+"EC",
+"PA",
+"CA",
+"GT",
+"CR",
+"SV",
+"HN",
+"NI",
+"VE",
+"BO",
+"PY",
+"UY",
+"DO",
+"PR"
+]
+},
+{
+"k": "cocktail-bar-and-lounge",
+"n": "Cocktail bar, lounge and wine bar",
+"d": "Classic and signature cocktails, wine by the glass, spirits and small plates to share, in an evening setting.",
+"c": [
+"CO",
+"MX",
+"BR",
+"US",
+"PE",
+"CL",
+"AR",
+"EC",
+"PA",
+"CA",
+"GT",
+"CR",
+"SV",
+"HN",
+"NI",
+"VE",
+"BO",
+"PY",
+"UY",
+"DO",
+"PR"
+]
+},
+{
+"k": "fonda-bar-chinchorro-y-picadas",
+"n": "Chinchorro and picada bar",
+"d": "Neighborhood bar with picada platters, chicharrón, patacones, fried bites, empanadas, skewers, beer and bottles.",
+"c": [
+"CO",
+"PR",
+"DO",
+"PA",
+"VE",
+"EC",
+"CR",
+"HN"
+]
+},
+{
+"k": "nightclub-and-bottle-service",
+"n": "Nightclub and bottle service",
+"d": "Nightclub with a dance floor, bottles to the table with mixers, drinks and a cover.",
+"c": [
+"CO",
+"MX",
+"BR",
+"US",
+"PE",
+"CL",
+"AR",
+"EC",
+"PA",
+"CA",
+"VE",
+"UY",
+"PY",
+"DO",
+"PR",
+"GT",
+"CR",
+"SV",
+"HN",
+"NI",
+"BO"
+]
+}
+],
+"items": 375,
+"categories": 36,
+"combos": 20
+},
+{
+"k": "boba-and-bubble-tea",
+"n": "Bubble tea and boba shops",
+"s": [
+{
+"k": "taiwanese-milk-tea-and-boba-shop",
+"n": "Classic boba and milk tea shop",
+"d": "Milk teas with tapioca pearls, fruit teas, slushes, yogurt drinks and a wall of toppings.",
+"c": [
+"US",
+"CA",
+"MX",
+"PR",
+"BR",
+"CO",
+"PE",
+"CL",
+"AR",
+"EC",
+"PA",
+"CR"
+]
+},
+{
+"k": "fresh-fruit-tea-and-cheese-foam-bar",
+"n": "Fresh fruit tea and cheese foam bar",
+"d": "Fresh-brewed teas shaken with real fruit, cheese foam and cream tops, tea lattes.",
+"c": [
+"US",
+"CA",
+"MX",
+"PR",
+"BR",
+"CO",
+"PE",
+"CL",
+"AR",
+"EC",
+"PA",
+"CR"
+]
+},
+{
+"k": "brown-sugar-and-fresh-milk-bar",
+"n": "Brown sugar boba and fresh milk bar",
+"d": "Brown sugar pearls cooked in the shop, fresh milk drinks, crème brûlée and tiger stripes.",
+"c": [
+"US",
+"CA",
+"MX",
+"PR",
+"BR",
+"CO",
+"PE",
+"CL",
+"AR",
+"EC",
+"PA",
+"CR"
+]
+},
+{
+"k": "boba-cafe-and-snack-shop",
+"n": "Boba café with snacks",
+"d": "Neighborhood boba café: milk teas, smoothies, Thai tea and Vietnamese coffee, popcorn chicken, fries and egg waffles.",
+"c": [
+"US",
+"CA",
+"MX",
+"PR",
+"BR",
+"CO",
+"PE",
+"CL",
+"AR",
+"EC",
+"PA",
+"CR"
+]
+}
+],
+"items": 201,
+"categories": 12,
+"combos": 6
+},
+{
+"k": "breakfast-and-diners",
+"n": "Breakfast places and diners",
+"s": [
+{
+"k": "desayunadero-andino-caldos-y-calentados",
+"n": "Andean breakfast spot with caldos, calentado and bolón",
+"d": "Traditional Andean breakfasts: morning broths, calentado, tamales, bolones, eggs, arepas, chocolate and coffee.",
+"c": [
+"CO",
+"EC",
+"VE",
+"PE",
+"BO",
+"PA"
+]
+},
+{
+"k": "desayunadero-mexicano-chilaquiles",
+"n": "Mexican breakfast spot and chilaquiles bar",
+"d": "Mexican breakfast: chilaquiles, eggs, molletes and café de olla.",
+"c": [
+"MX",
+"US",
+"GT"
+]
+},
+{
+"k": "desayuno-caribeno-y-centroamericano",
+"n": "Caribbean and Central American breakfast house",
+"d": "Caribbean and Central American breakfasts: mangú, gallo pinto, baleadas, hojaldras, juices and coffee.",
+"c": [
+"DO",
+"PR",
+"CR",
+"NI",
+"HN",
+"GT",
+"SV",
+"PA",
+"US"
+]
+},
+{
+"k": "north-american-breakfast-diner",
+"n": "North American breakfast diner and pancake house",
+"d": "All-day breakfast with eggs, pancakes and omelettes, plus diner burgers, bottomless coffee and juice.",
+"c": [
+"US",
+"CA",
+"MX",
+"PR",
+"PA",
+"CR"
+]
+},
+{
+"k": "tapiocaria-e-cuscuzeria-br",
+"n": "Brazilian tapioca & cuscuz café",
+"d": "Savory and sweet tapiocas, Northeast cuscuz, crepioca, cheese bread and Brazilian breakfast",
+"c": [
+"BR"
+]
+},
+{
+"k": "texas-breakfast-taco-and-kolache-shop",
+"n": "Texas breakfast taco & kolache shop",
+"d": "Texas morning counter: breakfast tacos on flour or corn tortillas, barbacoa and carne guisada, savory and fruit kolaches, migas plates, coffee and horchata.",
+"c": [
+"US"
+]
+}
+],
+"items": 353,
+"categories": 38,
+"combos": 26
+},
+{
+"k": "burgers",
+"n": "Burgers",
+"s": [
+{
+"k": "brazilian-lanchonete",
+"n": "Brazilian lanchonete",
+"d": "Brazilian snack bar: X-burgers, bauru, hot dogs, fried snacks and fresh juices.",
+"c": [
+"BR"
+]
+},
+{
+"k": "burger-bar-and-wings",
+"n": "Burger and wings bar",
+"d": "Burgers, wings by the count in your sauce, bar snacks and cold beer.",
+"c": [
+"CO",
+"MX",
+"BR",
+"US",
+"PE",
+"CL",
+"AR",
+"EC",
+"PA",
+"CA",
+"CR",
+"UY",
+"DO",
+"PR",
+"GT"
+]
+},
+{
+"k": "classic-burger-joint",
+"n": "Classic burger joint",
+"d": "Griddled or grilled beef burgers with fries, shakes and chicken sandwiches",
+"c": [
+"CO",
+"MX",
+"BR",
+"US",
+"PE",
+"CL",
+"AR",
+"EC",
+"PA",
+"CA",
+"GT",
+"CR",
+"SV",
+"HN",
+"NI",
+"VE",
+"BO",
+"PY",
+"UY",
+"DO",
+"PR"
+]
+},
+{
+"k": "colombian-street-burger",
+"n": "Colombian street burgers and hot dogs",
+"d": "Burgers, hot dogs, salchipapas and corn bowls with potato sticks, pineapple and sauces.",
+"c": [
+"CO"
+]
+},
+{
+"k": "diner",
+"n": "Diner",
+"d": "Burgers, sandwiches, hot plates, all-day breakfast, shakes and pie at a counter and booths",
+"c": [
+"US",
+"CA"
+]
+},
+{
+"k": "drive-in-fast-food",
+"n": "Drive-in / snack bar",
+"d": "Burgers, hot dogs and fried snacks with slushes, floats and shakes, served at the car or the counter.",
+"c": [
+"US",
+"CA"
+]
+},
+{
+"k": "gourmet-burgers",
+"n": "Gourmet burgers",
+"d": "Thick craft patties, brioche buns, fine cheeses and craft beer.",
+"c": [
+"CO",
+"MX",
+"BR",
+"US",
+"PE",
+"CL",
+"AR",
+"EC",
+"PA",
+"CA",
+"CR",
+"UY",
+"DO",
+"PR",
+"GT"
+]
+},
+{
+"k": "mexican-charcoal-burgers",
+"n": "Mexican charcoal burgers",
+"d": "Charcoal-grilled burgers with ham, pineapple and cheese, plus hot dogs.",
+"c": [
+"MX",
+"US"
+]
+},
+{
+"k": "peruvian-burger-shop",
+"n": "Peruvian burger and sanguche shop",
+"d": "Royal and a lo pobre burgers, chicharrón and butifarra sandwiches, and salchipapas.",
+"c": [
+"PE"
+]
+},
+{
+"k": "plant-based-burgers",
+"n": "Plant-based burgers",
+"d": "Plant patties, vegan chicken, fries and plant-based shakes. No meat.",
+"c": [
+"US",
+"CA",
+"MX",
+"BR",
+"CO",
+"AR",
+"CL",
+"PE"
+]
+},
+{
+"k": "smash-burgers",
+"n": "Smash burger joint",
+"d": "Beef smashed on the griddle for crispy edges, with cheese and potato buns; fries, shakes and little else.",
+"c": [
+"US",
+"CA",
+"MX",
+"CO",
+"BR",
+"AR",
+"CL",
+"PE",
+"EC",
+"PA",
+"UY",
+"DO",
+"GT",
+"CR",
+"VE"
+]
+},
+{
+"k": "southern-cone-burger",
+"n": "Southern Cone burgers and lomitos",
+"d": "Lomitos, chivitos, completos, choripanes and burgers as served in Chile, Argentina, Uruguay and Paraguay.",
+"c": [
+"CL",
+"AR",
+"UY",
+"PY"
+]
+},
+{
+"k": "venezuelan-street-burger",
+"n": "Venezuelan burgers and hot dogs",
+"d": "Special burgers with shredded fried potato, hot dogs, pepitos and patacones, Venezuelan street style",
+"c": [
+"VE",
+"CO",
+"PA",
+"CL",
+"US"
+]
+}
+],
+"items": 624,
+"categories": 45,
+"combos": 83
+},
+{
+"k": "cafes-and-coffee-shops",
+"n": "Cafes and coffee shops",
+"s": [
+{
+"k": "cafe-bistro-and-brunch",
+"n": "All-day brunch café and bistro",
+"d": "Eggs, toast, pancakes, sandwiches, bowls, specialty coffee and baked goods at any hour.",
+"c": [
+"CO",
+"MX",
+"BR",
+"US",
+"PE",
+"CL",
+"AR",
+"EC",
+"PA",
+"CA",
+"GT",
+"CR",
+"SV",
+"HN",
+"NI",
+"VE",
+"BO",
+"PY",
+"UY",
+"DO",
+"PR"
+]
+},
+{
+"k": "specialty-coffee-shop",
+"n": "Specialty coffee shop",
+"d": "Espresso, filter coffee and cold drinks from single origin beans, pastries and beans to go",
+"c": [
+"CO",
+"MX",
+"BR",
+"US",
+"PE",
+"CL",
+"AR",
+"EC",
+"PA",
+"CA",
+"GT",
+"CR",
+"SV",
+"HN",
+"NI",
+"VE",
+"BO",
+"PY",
+"UY",
+"DO",
+"PR"
+]
+},
+{
+"k": "traditional-latin-cafeteria-and-merienda",
+"n": "Traditional Latin café and merienda spot",
+"d": "Coffee, hot chocolate, empanadas, sandwiches and cakes for the afternoon snack",
+"c": [
+"CO",
+"MX",
+"PE",
+"CL",
+"AR",
+"EC",
+"PA",
+"GT",
+"CR",
+"SV",
+"HN",
+"NI",
+"VE",
+"BO",
+"PY",
+"UY",
+"DO",
+"PR",
+"BR"
+]
+}
+],
+"items": 183,
+"categories": 19,
+"combos": 18
+},
+{
+"k": "cajun-creole-and-seafood-boil",
+"n": "Cajun, Creole and seafood boil",
+"s": [
+{
+"k": "cajun-creole-kitchen",
+"n": "Cajun and Creole kitchen",
+"d": "Louisiana food: gumbo, jambalaya, étouffée, red beans and rice, po'boys, muffulettas, boudin, fried seafood plates and beignets.",
+"c": [
+"US",
+"CA"
+]
+},
+{
+"k": "cajun-seafood-boil-shop",
+"n": "Cajun seafood boil shop",
+"d": "Seafood boiled to order and served in a bag: crawfish, shrimp, crab legs, lobster, mussels and clams by the pound, with your sauce and spice level, plus fried baskets.",
+"c": [
+"US",
+"CA"
+]
+},
+{
+"k": "southern-fish-fry",
+"n": "Southern fish fry",
+"d": "Fried whiting, catfish, perch, tilapia and shrimp dinners with fries, slaw and white bread or two Southern sides, fish sandwiches and family packs.",
+"c": [
+"US",
+"CA"
+]
+}
+],
+"items": 133,
+"categories": 18,
+"combos": 3
+},
+{
+"k": "chicken-and-rotisserie",
+"n": "Fried chicken, wings and rotisserie",
+"s": [
+{
+"k": "asadero-y-pollo-broaster",
+"n": "Asadero and broaster chicken shop",
+"d": "Roast and broaster chicken by the whole, half and quarter, with salted potatoes, arepa, consommé and a daily lunch.",
+"c": [
+"CO",
+"EC",
+"VE",
+"BO",
+"PA"
+]
+},
+{
+"k": "crispy-fried-chicken-and-tenders",
+"n": "Crispy fried chicken & tenders",
+"d": "Crispy fried chicken, tenders, nuggets, sandwiches and buckets to share",
+"c": [
+"CO",
+"MX",
+"BR",
+"US",
+"PE",
+"CL",
+"AR",
+"EC",
+"PA",
+"CA",
+"GT",
+"CR",
+"SV",
+"HN",
+"NI",
+"VE",
+"BO",
+"PY",
+"UY",
+"DO",
+"PR"
+]
+},
+{
+"k": "pica-pollo-caribeno",
+"n": "Caribbean pica pollo",
+"d": "Dominican fried chicken by the piece with tostones, chofán and morir soñando.",
+"c": [
+"DO",
+"US"
+]
+},
+{
+"k": "polleria-pollo-a-la-brasa",
+"n": "Peruvian pollería",
+"d": "Charcoal rotisserie chicken with fries and sauces, grill, chaufa and chicha morada",
+"c": [
+"PE",
+"BO",
+"CL",
+"EC",
+"CO",
+"US",
+"AR"
+]
+},
+{
+"k": "pollo-asado-al-carbon-mx-ca",
+"n": "Mexican charcoal chicken and rosticería",
+"d": "Charcoal-grilled chicken whole, by the piece or by the quarter, with salsa, tortillas and sides.",
+"c": [
+"MX",
+"US",
+"GT",
+"SV",
+"HN",
+"NI",
+"CR"
+]
+},
+{
+"k": "quebec-rotisserie-and-galeteria",
+"n": "Rotisserie chicken house & galeteria",
+"d": "Rotisserie chicken with fries, coleslaw, poutine and ribs, or Brazilian galeto on the coals with polenta.",
+"c": [
+"CA",
+"BR"
+]
+},
+{
+"k": "wings-and-boneless-shop",
+"n": "Wings and boneless shop",
+"d": "Wing shop with wings and boneless in the sauce you pick, fries, dips and cold beer.",
+"c": [
+"MX",
+"US",
+"CO",
+"CA",
+"PE",
+"CL",
+"BR",
+"PA",
+"SV",
+"EC",
+"CR",
+"GT",
+"DO",
+"PR",
+"AR"
+]
+},
+{
+"k": "nashville-hot-chicken-shop",
+"n": "Nashville hot chicken shop",
+"d": "Fried chicken tenders, sliders and sandwiches dipped in cayenne oil, served on white bread with pickles, by heat level.",
+"c": [
+"US",
+"CA"
+]
+}
+],
+"items": 418,
+"categories": 40,
+"combos": 48
+},
+{
+"k": "chinese-and-chifa",
+"n": "Chinese food and chifa",
+"s": [
+{
+"k": "chifa-peruano-y-comida-china-latina",
+"n": "Peruvian chifa and Latin Chinese",
+"d": "Chaufa, tallarín saltado, wontons and wok dishes in the Peruvian and Latin style.",
+"c": [
+"CO",
+"MX",
+"BR",
+"US",
+"PE",
+"CL",
+"AR",
+"EC",
+"PA",
+"CA",
+"GT",
+"CR",
+"SV",
+"HN",
+"NI",
+"VE",
+"BO",
+"PY",
+"UY",
+"DO",
+"PR"
+]
+},
+{
+"k": "dim-sum-and-cantonese-noodle-house",
+"n": "Dim sum, dumpling and Cantonese BBQ house",
+"d": "Steamed dim sum, dumplings, roast duck and pork, congee and noodles.",
+"c": [
+"US",
+"CA",
+"MX",
+"BR",
+"PE",
+"PA"
+]
+},
+{
+"k": "hot-pot-and-sichuan",
+"n": "Hot pot and Sichuan",
+"d": "Hot pot with mala broths, spicy Sichuan plates and hand-pulled noodles",
+"c": [
+"US",
+"CA",
+"MX",
+"BR",
+"PE",
+"AR",
+"CL",
+"CO",
+"PA"
+]
+},
+{
+"k": "north-american-chinese-and-wok",
+"n": "North American Chinese takeout & wok express",
+"d": "Combo plates with rice and egg roll, General Tso's chicken, lo mein and fried rice to go.",
+"c": [
+"US",
+"CA",
+"PR",
+"MX"
+]
+}
+],
+"items": 324,
+"categories": 30,
+"combos": 25
+},
+{
+"k": "daily-lunch-and-homestyle",
+"n": "Daily lunch and home-style meals",
+"s": [
+{
+"k": "corrientazo-y-ejecutivo-andino",
+"n": "Corrientazo and executive lunch spot",
+"d": "Daily lunch with soup, main plate and juice at a fixed price, plus special plates and extra portions",
+"c": [
+"CO",
+"EC",
+"PE",
+"BO",
+"VE"
+]
+},
+{
+"k": "fonda-comida-corrida-mx",
+"n": "Mexican fonda and cocina económica",
+"d": "Neighborhood Mexican fonda serving comida corrida: soup, rice, a guisado, agua fresca and dessert.",
+"c": [
+"MX",
+"GT",
+"US"
+]
+},
+{
+"k": "prato-feito-marmitaria-e-quilo-br",
+"n": "Brazilian prato feito, marmitex and by-weight lunch",
+"d": "Rice, beans and the day's meat, takeout marmitex and pay-by-weight buffet.",
+"c": [
+"BR"
+]
+},
+{
+"k": "rotiseria-y-minutas-cono-sur",
+"n": "Southern Cone rotisería and minutas",
+"d": "Take-away counter of home-style food: milanesas, spit-roast chicken, tarts, empanadas and pasta.",
+"c": [
+"AR",
+"UY",
+"CL",
+"PY"
+]
+},
+{
+"k": "soda-y-comedor-centroamericano-caribeno",
+"n": "Soda, fonda and comedor lunch counter",
+"d": "Home-style daily lunch in Costa Rica, Panama, the Dominican Republic and more: casados, plate of the day, natural drinks.",
+"c": [
+"CR",
+"PA",
+"DO",
+"NI",
+"HN"
+]
+}
+],
+"items": 300,
+"categories": 27,
+"combos": 15
+},
+{
+"k": "desserts-and-sweets",
+"n": "Desserts, cake shops and sweets",
+"s": [
+{
+"k": "chocolate-shop-and-bonbons",
+"n": "Chocolate shop and bonbons",
+"d": "Bonbons, truffles, bars and hot chocolate, at the counter or in gift boxes.",
+"c": [
+"AR",
+"BR",
+"CL",
+"CO",
+"EC",
+"MX",
+"PE",
+"UY",
+"US",
+"CA"
+]
+},
+{
+"k": "cookie-brownie-and-cupcake-shop",
+"n": "Stuffed cookie, brownie and cupcake shop",
+"d": "Thick and stuffed cookies, brownies and cupcakes, in boxes of 4, 6 or 12, with milk and coffee.",
+"c": [
+"CO",
+"MX",
+"BR",
+"US",
+"PE",
+"CL",
+"AR",
+"EC",
+"PA",
+"CA",
+"GT",
+"CR",
+"SV",
+"HN",
+"NI",
+"VE",
+"BO",
+"PY",
+"UY",
+"DO",
+"PR"
+]
+},
+{
+"k": "creperia-waffleria-y-churreria",
+"n": "Crepe, waffle and churro bar",
+"d": "Sweet and savory crepes, waffles, filled churros, wafers, shakes and coffee.",
+"c": [
+"CO",
+"MX",
+"BR",
+"US",
+"PE",
+"CL",
+"AR",
+"EC",
+"PA",
+"CA",
+"GT",
+"CR",
+"SV",
+"HN",
+"NI",
+"VE",
+"BO",
+"PY",
+"UY",
+"DO",
+"PR"
+]
+},
+{
+"k": "doceria-e-confeitaria-brasileira",
+"n": "Brazilian doceria and confeitaria",
+"d": "Brigadeiros and docinhos, cake jars, slices, party cakes, brownies and savory bites",
+"c": [
+"BR",
+"US",
+"PY",
+"UY"
+]
+},
+{
+"k": "pasteleria-y-reposteria-latina",
+"n": "Latin cake and dessert shop",
+"d": "Tres leches, milhojas, cakes by the slice or whole, alfajores, cold desserts and coffee.",
+"c": [
+"CO",
+"MX",
+"PE",
+"CL",
+"AR",
+"EC",
+"PA",
+"GT",
+"CR",
+"SV",
+"HN",
+"NI",
+"VE",
+"BO",
+"PY",
+"UY",
+"DO",
+"PR",
+"US",
+"CA"
+]
+}
+],
+"items": 316,
+"categories": 30,
+"combos": 15
+},
+{
+"k": "drink-shops",
+"n": "Loaded tea and soda drink shops",
+"s": [
+{
+"k": "loaded-tea-shop",
+"n": "Loaded tea and shake shop",
+"d": "Colorful energy teas by named flavor, protein shakes, protein coffee, açaí bowls, protein waffles and mini donuts.",
+"c": [
+"US"
+]
+},
+{
+"k": "dirty-soda-shop",
+"n": "Dirty soda shop",
+"d": "Fountain sodas mixed with flavor syrups, cream or coconut cream and fresh lime, plus energy drinks, hot cocoa, frosted sugar cookies and pretzel bites.",
+"c": [
+"US"
+]
+}
+],
+"items": 69,
+"categories": 14,
+"combos": 2
+},
+{
+"k": "hot-dogs-and-street-fast-food",
+"n": "Hot dogs, loaded fries and street fast food",
+"s": [
+{
+"k": "perros-y-salchipapas-andinos",
+"n": "Andean hot dogs, salchipapas and desgranados",
+"d": "Hot dogs with potato sticks and pineapple sauce, salchipapas and patacones.",
+"c": [
+"CO",
+"EC",
+"VE",
+"PE",
+"PA"
+]
+},
+{
+"k": "completo-chileno-fuente-de-soda",
+"n": "Chilean completo and sandwich shop",
+"d": "Chilean hot dogs piled with mashed avocado, tomato and mayo, plus steak sandwiches.",
+"c": [
+"CL"
+]
+},
+{
+"k": "cachorro-quente-prensado-br",
+"n": "Brazilian pressed hot dog stand",
+"d": "Griddle-pressed Brazilian hot dogs loaded with mashed potato, corn and potato sticks.",
+"c": [
+"BR"
+]
+},
+{
+"k": "pancheria-y-choripaneria",
+"n": "Argentine and Uruguayan pancho and choripán stand",
+"d": "Superpanchos topped with potato sticks, spicy Hungarian sausages and grilled choripán.",
+"c": [
+"AR",
+"UY",
+"PY",
+"BO"
+]
+},
+{
+"k": "hot-dogs-sonorenses-y-carritos-mx",
+"n": "Sonoran and Mexican bacon-wrapped hot dog stand",
+"d": "Steamed bolillo buns with bacon-wrapped franks, pinto beans, grilled onions and chiles.",
+"c": [
+"MX",
+"US",
+"GT"
+]
+},
+{
+"k": "american-hot-dog-and-sausage-stand",
+"n": "American hot dog and sausage stand",
+"d": "All-beef franks, chili cheese dogs, battered corn dogs, cheese fries and milkshakes.",
+"c": [
+"US",
+"CA",
+"PR",
+"MX",
+"PA"
+]
+},
+{
+"k": "casse-croute-and-poutinerie",
+"n": "Canadian casse-croûte and poutinerie",
+"d": "Squeaky cheese curd poutines, steamed and toasted hot dogs, guédille rolls and burgers.",
+"c": [
+"CA",
+"US"
+]
+}
+],
+"items": 227,
+"categories": 28,
+"combos": 45
+},
+{
+"k": "ice-cream-acai-and-juices",
+"n": "Ice cream, acai and juice bars",
+"s": [
+{
+"k": "acaiteria-brasileira",
+"n": "Brazilian açaí shop",
+"d": "Build-your-own açaí bowls, boats to share, cupuaçu, sorbets and smoothies.",
+"c": [
+"BR",
+"US",
+"PY",
+"AR",
+"UY",
+"CO",
+"CL",
+"PE",
+"CR",
+"PA",
+"PR"
+]
+},
+{
+"k": "frozen-yogurt-and-soft-serve",
+"n": "Frozen yogurt and soft-serve shop",
+"d": "Machine soft serve and frozen yogurt in cones, cups or by weight, with a toppings bar.",
+"c": [
+"US",
+"CA",
+"PR",
+"MX",
+"PA",
+"PE",
+"VE",
+"DO"
+]
+},
+{
+"k": "fruteria-y-heladeria-colombiana-tropical",
+"n": "Colombian fruit salad and ice cream shop",
+"d": "Fruit salads with ice cream, cream and cheese, salpicones, cholados, cups and juices.",
+"c": [
+"CO"
+]
+},
+{
+"k": "heladeria-y-gelateria-artesanal",
+"n": "Artisan ice cream and gelato shop",
+"d": "Ice cream made in-house: scoops in cones or cups, tubs to go, sundaes, shakes and bars.",
+"c": [
+"CO",
+"MX",
+"BR",
+"US",
+"PE",
+"CL",
+"AR",
+"EC",
+"PA",
+"CA",
+"GT",
+"CR",
+"SV",
+"HN",
+"NI",
+"VE",
+"BO",
+"PY",
+"UY",
+"DO",
+"PR"
+]
+},
+{
+"k": "juice-and-smoothie-bar",
+"n": "Juice, smoothie and protein shake bar",
+"d": "Fresh and pressed juices, smoothies, protein shakes, wellness shots and bowls.",
+"c": [
+"CO",
+"MX",
+"BR",
+"US",
+"PE",
+"CL",
+"AR",
+"EC",
+"PA",
+"CA",
+"GT",
+"CR",
+"SV",
+"HN",
+"NI",
+"VE",
+"BO",
+"PY",
+"UY",
+"DO",
+"PR"
+]
+},
+{
+"k": "paleteria-y-neveria-mexicana",
+"n": "Mexican paletería and nevería",
+"d": "Water and cream paletas, nieves, mangonadas, chamoyadas, strawberries and cream, esquites and aguas frescas",
+"c": [
+"MX",
+"US",
+"GT",
+"SV",
+"HN",
+"CO",
+"CR"
+]
+},
+{
+"k": "us-ice-cream-scoop-shop",
+"n": "Ice cream parlor (US scoop shop)",
+"d": "An American scoop shop: hard ice cream by the scoop in a cup or cone, sundaes, banana splits, shakes and malts, floats, mix-in creations, hand-packed pints and quarts, and ice cream cakes.",
+"c": [
+"US",
+"CA"
+]
+},
+{
+"k": "frozen-custard-stand",
+"n": "Frozen custard stand",
+"d": "A Midwest-style frozen custard stand: fresh custard made all day, vanilla, chocolate and a flavor of the day in cones and dishes, concretes blended with mix-ins, sundaes, shakes and malts, floats, and hand-packed pints and quarts. Only the custard menu (many stands also sell burgers).",
+"c": [
+"US",
+"CA"
+]
+},
+{
+"k": "us-gelato-shop",
+"n": "Gelato shop (gelateria)",
+"d": "Italian-style gelato and sorbetto by the cup, cone and pint, with affogato and espresso drinks.",
+"c": [
+"US",
+"CA"
+]
+},
+{
+"k": "italian-ice-and-shave-ice",
+"n": "Italian ice & shave ice stand",
+"d": "Italian ice and gelati, Hawaiian shave ice, snow cones and sno-balls, with custard and toppings.",
+"c": [
+"US",
+"CA"
+]
+}
+],
+"items": 420,
+"categories": 56,
+"combos": 22
+},
+{
+"k": "indian-and-indo-caribbean",
+"n": "Indian, curry, dosa and Indo-Caribbean roti",
+"s": [
+{
+"k": "indian-street-food-chaat-and-mithai",
+"n": "Indian chaat and sweet shop",
+"d": "Chaat, pani puri, kathi rolls, samosas and Indian sweets by weight",
+"c": [
+"US",
+"CA"
+]
+},
+{
+"k": "indo-caribbean-roti-and-doubles-shop",
+"n": "Indo-Caribbean roti & doubles shop",
+"d": "Curry-filled rotis, chickpea doubles and Trinidad and Guyana plates.",
+"c": [
+"CA",
+"US",
+"PA"
+]
+},
+{
+"k": "north-indian-curry-and-tandoor",
+"n": "North Indian curry and tandoor house",
+"d": "Creamy curries, tandoori grill, biryani and naan from northern India",
+"c": [
+"US",
+"CA",
+"MX",
+"BR",
+"CO",
+"PA",
+"CR",
+"CL",
+"PE",
+"AR",
+"PR"
+]
+},
+{
+"k": "south-indian-dosa-and-idli-house",
+"n": "South Indian dosa, idli & vegetarian kitchen",
+"d": "Dosas, idlis, vadas, uttapams and thalis from a mostly vegetarian South Indian kitchen",
+"c": [
+"US",
+"CA"
+]
+}
+],
+"items": 293,
+"categories": 29,
+"combos": 23
+},
+{
+"k": "latin-american-home-cooking",
+"n": "Latin American home cooking",
+"s": [
+{
+"k": "argentine-uruguayan-restaurant",
+"n": "Argentine and Uruguayan bodegón",
+"d": "Neighborhood restaurant with milanesas, homemade pasta and generous plates.",
+"c": [
+"AR",
+"UY",
+"MX",
+"BR",
+"CL",
+"US"
+]
+},
+{
+"k": "bolivian-restaurant",
+"n": "Bolivian restaurant",
+"d": "Salteñas, peanut soup, pique macho and silpancho, Bolivian style.",
+"c": [
+"BO",
+"US",
+"AR",
+"CL",
+"BR"
+]
+},
+{
+"k": "brazilian-restaurant",
+"n": "Brazilian restaurant",
+"d": "Feijoada, Minas and northeastern cooking, parmegianas and lunch plates",
+"c": [
+"BR",
+"US",
+"CA",
+"AR"
+]
+},
+{
+"k": "central-american-restaurant",
+"n": "Central American restaurant",
+"d": "Home cooking of El Salvador, Guatemala, Honduras and Nicaragua: pupusas, baleadas, soups and nacatamal.",
+"c": [
+"SV",
+"GT",
+"HN",
+"NI",
+"US"
+]
+},
+{
+"k": "chilean-restaurant",
+"n": "Chilean restaurant or picada",
+"d": "Chilean home cooking: cazuela, pastel de choclo, beans and empanadas",
+"c": [
+"CL",
+"US",
+"MX"
+]
+},
+{
+"k": "colombian-restaurant",
+"n": "Colombian restaurant",
+"d": "Bandeja paisa, ajiaco, sancochos and home-style plates with arepa, patacón and coconut limeade.",
+"c": [
+"CO",
+"US",
+"CA",
+"PA",
+"EC"
+]
+},
+{
+"k": "cuban-restaurant",
+"n": "Cuban restaurant",
+"d": "Cuban home cooking: ropa vieja, roast pork, moros y cristianos, Cuban sandwich and cafecito",
+"c": [
+"US",
+"MX",
+"PA",
+"CO",
+"PR",
+"CA",
+"VE"
+]
+},
+{
+"k": "dominican-restaurant",
+"n": "Dominican restaurant",
+"d": "Dominican home cooking: la bandera, mangú, sancocho, mofongo and fried snacks.",
+"c": [
+"DO",
+"US",
+"PR"
+]
+},
+{
+"k": "ecuadorian-restaurant",
+"n": "Ecuadorian restaurant",
+"d": "Encebollado, hornado, fritada, secos and llapingachos from the Andes and the coast",
+"c": [
+"EC",
+"US"
+]
+},
+{
+"k": "haitian-restaurant",
+"n": "Haitian restaurant",
+"d": "Haitian Creole cooking: griot, tasso, legim, pikliz and soup joumou",
+"c": [
+"US",
+"CA",
+"DO",
+"CL",
+"BR"
+]
+},
+{
+"k": "lechoneria-colombiana",
+"n": "Colombian lechonería",
+"d": "Tolima-style lechona by portion or weight, tamales, arepa and insulso, plus lechona for events",
+"c": [
+"CO",
+"US"
+]
+},
+{
+"k": "paraguayan-restaurant",
+"n": "Paraguayan restaurant",
+"d": "Food from Paraguay: sopa paraguaya, chipa, vori vori, broths, milanesas and asado.",
+"c": [
+"PY",
+"AR",
+"BR",
+"US"
+]
+},
+{
+"k": "peruvian-restaurant",
+"n": "Peruvian restaurant",
+"d": "Criollo cooking from Peru: lomo saltado, ají de gallina, causas, soups and desserts.",
+"c": [
+"PE",
+"CL",
+"US",
+"AR",
+"CO",
+"EC",
+"BO",
+"PA",
+"CA",
+"MX",
+"BR",
+"CR"
+]
+},
+{
+"k": "puerto-rican-restaurant",
+"n": "Puerto Rican restaurant",
+"d": "Mofongo, pernil, rice with pigeon peas, fritters and pasteles.",
+"c": [
+"PR",
+"US"
+]
+},
+{
+"k": "venezuelan-restaurant",
+"n": "Venezuelan restaurant",
+"d": "Pabellón criollo, cachapas, grill and soups of Venezuelan home cooking",
+"c": [
+"VE",
+"CO",
+"US",
+"PE",
+"CL",
+"PA",
+"EC",
+"MX",
+"CA",
+"BR",
+"AR"
+]
+}
+],
+"items": 910,
+"categories": 59,
+"combos": 105
+},
+{
+"k": "middle-eastern-and-shawarma",
+"n": "Middle Eastern, shawarma and Mediterranean",
+"s": [
+{
+"k": "esfiharia-e-restaurante-arabe-br",
+"n": "Brazilian esfiharia & Arabic restaurant",
+"d": "Open and closed esfihas, kibbeh, beirutes and Arabic dishes in the Syrian-Lebanese Brazilian style.",
+"c": [
+"BR"
+]
+},
+{
+"k": "greek-restaurant-and-souvlaki-house",
+"n": "Greek restaurant and souvlaki house",
+"d": "Souvlaki, gyros, moussaka, mezze and baklava, Greek style",
+"c": [
+"US",
+"CA"
+]
+},
+{
+"k": "halal-cart-gyro-and-shish-taouk",
+"n": "Halal platters, gyro and shish taouk",
+"d": "Chicken or gyro platters over rice with white sauce, pitas and shish taouk",
+"c": [
+"US",
+"CA"
+]
+},
+{
+"k": "shawarma-and-falafel-shop-latam",
+"n": "Shawarma, falafel and Lebanese-Latin grill",
+"d": "Shawarma wraps, falafel and Lebanese-style Arabic plates, with the meat carved off the spit.",
+"c": [
+"CO",
+"MX",
+"VE",
+"BR",
+"AR",
+"CL",
+"PE",
+"EC",
+"PA",
+"DO",
+"UY",
+"US",
+"CA"
+]
+},
+{
+"k": "tacos-arabes-puebla-mx",
+"n": "Puebla-style tacos árabes shop",
+"d": "Puebla taquería with spit-roasted carne árabe in pita, plus cemitas, jocoque and mezze",
+"c": [
+"MX",
+"US"
+]
+},
+{
+"k": "turkish-persian-kebab-house",
+"n": "Turkish, Persian and Afghan kebab house",
+"d": "Grilled kebabs, döner and rice plates from Turkey, Iran and Afghanistan",
+"c": [
+"US",
+"CA"
+]
+}
+],
+"items": 437,
+"categories": 33,
+"combos": 36
+},
+{
+"k": "pizza-and-italian",
+"n": "Pizza and Italian",
+"s": [
+{
+"k": "neighborhood-delivery-pizzeria",
+"n": "Neighborhood delivery pizzeria",
+"d": "Classic round pizzas by size, half-and-half, garlic bread and sodas.",
+"c": [
+"CO",
+"MX",
+"BR",
+"US",
+"PE",
+"CL",
+"AR",
+"EC",
+"PA",
+"CA",
+"GT",
+"CR",
+"SV",
+"HN",
+"NI",
+"VE",
+"BO",
+"PY",
+"UY",
+"DO",
+"PR"
+]
+},
+{
+"k": "ny-slice-shop",
+"n": "New York-style slice shop",
+"d": "Wide foldable slices reheated in a deck oven, 18-inch pies and garlic knots.",
+"c": [
+"US",
+"CA",
+"MX",
+"CO",
+"PA",
+"PR",
+"DO",
+"CR"
+]
+},
+{
+"k": "brazilian-pizzaria",
+"n": "Brazilian-style pizzeria",
+"d": "Savory pies with creamy cheese and calabresa, stuffed crusts and sweet pizzas.",
+"c": [
+"BR"
+]
+},
+{
+"k": "argentine-uruguayan-pizzeria",
+"n": "Argentine and Uruguayan pizzeria",
+"d": "Thick pan or stone-baked pies loaded with mozzarella, onion fugazzeta and faina.",
+"c": [
+"AR",
+"UY",
+"PY"
+]
+},
+{
+"k": "neapolitan-wood-fired-pizza",
+"n": "Neapolitan and wood-fired pizzeria",
+"d": "Blistered individual wood-fired pies with fresh mozzarella, antipasti and wine.",
+"c": [
+"CO",
+"MX",
+"BR",
+"US",
+"PE",
+"CL",
+"AR",
+"EC",
+"PA",
+"CA",
+"GT",
+"CR",
+"SV",
+"HN",
+"NI",
+"VE",
+"BO",
+"PY",
+"UY",
+"DO",
+"PR"
+]
+},
+{
+"k": "trattoria-and-pasta-house",
+"n": "Italian trattoria and pasta house",
+"d": "Sit-down Italian kitchen serving fresh and baked pastas, risottos and wine.",
+"c": [
+"CO",
+"MX",
+"BR",
+"US",
+"PE",
+"CL",
+"AR",
+"EC",
+"PA",
+"CA",
+"GT",
+"CR",
+"SV",
+"HN",
+"NI",
+"VE",
+"BO",
+"PY",
+"UY",
+"DO",
+"PR"
+]
+},
+{
+"k": "fast-casual-pasta-box",
+"n": "Fast-casual pasta bar",
+"d": "Counter-service pasta bowls where guests pick pasta, sauce and mix-ins.",
+"c": [
+"BR",
+"CO",
+"MX",
+"US",
+"CA",
+"PE",
+"CL",
+"AR"
+]
+},
+{
+"k": "deep-dish-and-detroit-pizza",
+"n": "Chicago deep dish and Detroit pizza",
+"d": "Thick buttery pan deep dish pies and rectangular Detroit squares with crispy cheese edges.",
+"c": [
+"US",
+"CA",
+"MX",
+"BR",
+"CO"
+]
+}
+],
+"items": 377,
+"categories": 35,
+"combos": 44
+},
+{
+"k": "sandwiches-and-delis",
+"n": "Sandwiches, subs and delis",
+"s": [
+{
+"k": "sub-and-hoagie-shop",
+"n": "Sub, hoagie and cheesesteak shop",
+"d": "Hot and cold submarine sandwiches baked fresh in 6-inch or footlong.",
+"c": [
+"CO",
+"MX",
+"BR",
+"US",
+"PE",
+"CL",
+"AR",
+"EC",
+"PA",
+"CA",
+"GT",
+"CR",
+"SV",
+"HN",
+"NI",
+"VE",
+"BO",
+"PY",
+"UY",
+"DO",
+"PR"
+]
+},
+{
+"k": "sangucheria-peruana",
+"n": "Peruvian sangucheria",
+"d": "Crispy pork chicharron, wood-roasted turkey and country ham on French rolls.",
+"c": [
+"PE",
+"CL",
+"US",
+"CO",
+"EC"
+]
+},
+{
+"k": "fuente-de-soda-churrascos-y-lomitos",
+"n": "South American steak sandwich shop",
+"d": "Griddled thin-sliced steak churrascos, Argentine lomitos and Uruguayan chivitos.",
+"c": [
+"CL",
+"AR",
+"UY",
+"PY",
+"BO"
+]
+},
+{
+"k": "north-american-deli-and-bagel-shop",
+"n": "North American deli and bagel shop",
+"d": "Fresh bagels with schmear and lox, hot pastrami on rye, smoked meat and soups.",
+"c": [
+"US",
+"CA",
+"MX",
+"PA"
+]
+},
+{
+"k": "sandwicheria-cubana-y-caribena",
+"n": "Cuban and Caribbean sandwich shop",
+"d": "Pressed Cuban sandwiches, medianoches, Puerto Rican tripletas and croquetas.",
+"c": [
+"PR",
+"DO",
+"US",
+"PA",
+"CO",
+"VE",
+"CR"
+]
+}
+],
+"items": 223,
+"categories": 27,
+"combos": 28
+},
+{
+"k": "seafood-and-cevicherias",
+"n": "Seafood, cevicherias and marisquerias",
+"s": [
+{
+"k": "cevicheria-peruana-y-ecuatoriana",
+"n": "Peruvian and Ecuadorian cevicheria",
+"d": "Citrus-cured ceviches, leche de tigre, crispy jalea, encebollado and seafood rice.",
+"c": [
+"PE",
+"EC",
+"CL",
+"CO",
+"US",
+"PA",
+"AR",
+"BO",
+"CR"
+]
+},
+{
+"k": "marisqueria-mexicana-sinaloa",
+"n": "Mexican marisqueria and Sinaloa seafood",
+"d": "Sinaloa aguachiles, seafood tostadas, shrimp cocktails, fish tacos and micheladas.",
+"c": [
+"MX",
+"US",
+"GT"
+]
+},
+{
+"k": "pescaderia-y-mariscos-caribenos",
+"n": "Caribbean fried fish and seafood house",
+"d": "Whole fried red snapper and tilapia, creamy seafood cazuela, coconut rice and tostones.",
+"c": [
+"CO",
+"PA",
+"DO",
+"PR",
+"VE",
+"CR",
+"HN",
+"NI",
+"GT",
+"EC"
+]
+},
+{
+"k": "peixaria-e-frutos-do-mar-br",
+"n": "Brazilian seafood house and beach kiosk",
+"d": "Clay-pot moquecas, shrimp bobo, stuffed crab shells, fried fish portions and caipirinhas.",
+"c": [
+"BR"
+]
+},
+{
+"k": "north-american-seafood-boil-and-fish-chips",
+"n": "North American fish and chips, clam shack and Cajun boil",
+"d": "Cajun garlic-butter crab and shrimp boil bags, beer-battered fish and chips and lobster rolls.",
+"c": [
+"US",
+"CA",
+"PR"
+]
+},
+{
+"k": "marisqueria-chilena",
+"n": "Chilean coastal marisqueria and market seafood",
+"d": "Paila marina stew, conger eel caldillo, parmesan razor clams, crab chupe and seafood empanadas.",
+"c": [
+"CL"
+]
+}
+],
+"items": 340,
+"categories": 36,
+"combos": 29
+},
+{
+"k": "steakhouses-barbecue-and-grill",
+"n": "Steakhouses, barbecue and grill",
+"s": [
+{
+"k": "american-smokehouse-bbq",
+"n": "American BBQ smokehouse",
+"d": "Smoked brisket, ribs and pulled pork, by weight or on a plate, with classic sides",
+"c": [
+"US",
+"CA",
+"MX",
+"BR",
+"CO",
+"CR",
+"PA",
+"PR"
+]
+},
+{
+"k": "american-steakhouse-and-grill",
+"n": "American steakhouse and grill",
+"d": "Steaks, ribs, burgers and salads in the American casual-dining style",
+"c": [
+"US",
+"CA",
+"MX",
+"BR",
+"PE",
+"CL",
+"AR",
+"EC",
+"PA",
+"PR",
+"DO",
+"GT",
+"CR",
+"HN"
+]
+},
+{
+"k": "anticucheria-peruana",
+"n": "Peruvian anticucho grill",
+"d": "Beef heart skewers, offal and Peruvian street-style grill",
+"c": [
+"PE",
+"CL",
+"BO",
+"US"
+]
+},
+{
+"k": "carnes-asadas-y-parrilladas-nortenas-mx",
+"n": "Northern Mexican carne asada and arrachera grill",
+"d": "Arrachera, carne asada, grill platters, cheeses and tacos on flour tortillas",
+"c": [
+"MX",
+"US",
+"GT"
+]
+},
+{
+"k": "churrascaria-e-espetinhos-br",
+"n": "Brazilian churrascaria and skewer grill",
+"d": "Skewers on the coals, churrasco, rodízio and sides, Brazilian style",
+"c": [
+"BR",
+"PY",
+"US"
+]
+},
+{
+"k": "parrilla-argentina-uruguaya",
+"n": "Argentine and Uruguayan parrilla",
+"d": "Charcoal-grilled beef with offal, steaks, mixed grills and wine.",
+"c": [
+"AR",
+"UY",
+"PY",
+"CL",
+"BR",
+"BO",
+"CO",
+"PE",
+"US",
+"MX",
+"PA"
+]
+},
+{
+"k": "parrilla-colombiana-y-andina",
+"n": "Colombian & Andean steakhouse",
+"d": "Punta de anca, carne a la llanera, sharing picadas and chicharrón, with potato, yuca and arepa",
+"c": [
+"CO",
+"VE",
+"EC"
+]
+}
+],
+"items": 448,
+"categories": 33,
+"combos": 38
+},
+{
+"k": "sushi-and-japanese",
+"n": "Sushi, Nikkei, ramen and Japanese food",
+"s": [
+{
+"k": "hibachi-and-teppanyaki-grill",
+"n": "Hibachi & teppanyaki grill",
+"d": "Chef-grilled steak, chicken, seafood and vegetables with fried rice and yum yum sauce.",
+"c": [
+"US",
+"CA",
+"MX",
+"PA"
+]
+},
+{
+"k": "izakaya-and-yakitori-bar",
+"n": "Izakaya and yakitori bar",
+"d": "Japanese pub of grilled skewers, small plates to share, sake and beer",
+"c": [
+"US",
+"CA",
+"BR",
+"MX"
+]
+},
+{
+"k": "latin-fusion-sushi-and-temakeria",
+"n": "Latin-style sushi bar and temakeria",
+"d": "Cream cheese rolls, hot rolls, temakis and combo boats",
+"c": [
+"CO",
+"MX",
+"BR",
+"US",
+"PE",
+"CL",
+"AR",
+"EC",
+"PA",
+"CA",
+"GT",
+"CR",
+"SV",
+"HN",
+"NI",
+"VE",
+"BO",
+"PY",
+"UY",
+"DO",
+"PR"
+]
+},
+{
+"k": "nikkei-peruvian-japanese",
+"n": "Nikkei restaurant",
+"d": "Peruvian-Japanese cooking: tiraditos, acevichado makis and woks.",
+"c": [
+"PE",
+"CL",
+"BR",
+"CO",
+"AR",
+"US",
+"CA",
+"PA",
+"MX",
+"EC",
+"UY"
+]
+},
+{
+"k": "poke-bowl-bar",
+"n": "Poke bowl shop",
+"d": "Rice bowls with marinated raw fish, built your way or from the house list",
+"c": [
+"US",
+"CA",
+"BR",
+"MX",
+"CO",
+"CL",
+"PE",
+"AR",
+"PA",
+"CR",
+"PR"
+]
+},
+{
+"k": "ramen-and-noodle-bar",
+"n": "Ramen, bao and Asian noodle bar",
+"d": "Ramen in pork, miso or soy broth, with baos, gyoza and rice bowls.",
+"c": [
+"US",
+"CA",
+"MX",
+"BR",
+"CO",
+"PE",
+"CL",
+"AR",
+"PA",
+"CR"
+]
+},
+{
+"k": "teriyaki-and-donburi-shop",
+"n": "Teriyaki and rice bowl shop",
+"d": "Teriyaki plates with rice, donburi bowls, katsu, yakisoba and gyoza.",
+"c": [
+"US",
+"CA",
+"MX",
+"BR",
+"CO",
+"PA",
+"PR"
+]
+}
+],
+"items": 449,
+"categories": 34,
+"combos": 41
+},
+{
+"k": "tacos-and-mexican",
+"n": "Tacos and Mexican food",
+"s": [
+{
+"k": "taqueria-pastor-y-suadero",
+"n": "Traditional street taqueria",
+"d": "Spit-roasted al pastor, griddled suadero, gringas and alambres.",
+"c": [
+"MX",
+"US",
+"GT",
+"CO",
+"CA",
+"CR",
+"PA",
+"SV",
+"HN"
+]
+},
+{
+"k": "birrieria-y-barbacoa",
+"n": "Birrieria and barbacoa shop",
+"d": "Crisp quesabirrias, braised birria or barbacoa tacos and hot broth.",
+"c": [
+"MX",
+"US",
+"CA",
+"CO",
+"GT",
+"SV",
+"PR"
+]
+},
+{
+"k": "carnitas-y-chicharron",
+"n": "Michoacan carnitas shop",
+"d": "Copper-kettle pork carnitas by the taco, torta or weight with salsas.",
+"c": [
+"MX",
+"US"
+]
+},
+{
+"k": "antojitos-mexicanos-y-cenaduria",
+"n": "Mexican antojitos spot",
+"d": "Corn masa sopes, huaraches, gorditas, crispy flautas and hot pozole.",
+"c": [
+"MX",
+"US",
+"GT"
+]
+},
+{
+"k": "torteria-mexicana",
+"n": "Mexican torteria",
+"d": "Griddled Mexican telera sandwiches, milanesa, cubanas and fruit shakes.",
+"c": [
+"MX",
+"US",
+"GT"
+]
+},
+{
+"k": "burritos-tex-mex-fast-casual",
+"n": "Fast-casual burritos & bowls",
+"d": "Build-your-own flour burritos, rice bowls, loaded nachos and tacos.",
+"c": [
+"CO",
+"MX",
+"BR",
+"US",
+"PE",
+"CL",
+"AR",
+"EC",
+"PA",
+"CA",
+"GT",
+"CR",
+"SV",
+"HN",
+"NI",
+"VE",
+"BO",
+"PY",
+"UY",
+"DO",
+"PR"
+]
+},
+{
+"k": "tacos-de-guisado-y-canasta",
+"n": "Morning stew & basket tacos",
+"d": "Clay-pot homestyle stews over rice, steamed basket and breakfast tacos.",
+"c": [
+"MX",
+"US"
+]
+},
+{
+"k": "tortilleria-and-masa-shop",
+"n": "Tortilleria and masa shop",
+"d": "Freshly pressed tortillas by weight, nixtamal masa, chips and salsas.",
+"c": [
+"MX",
+"US",
+"GT",
+"SV",
+"HN"
+]
+},
+{
+"k": "mexican-sit-down-and-tex-mex",
+"n": "Mexican & Tex-Mex restaurant",
+"d": "Sizzling fajitas, enchiladas, combo plates with rice and beans, margaritas.",
+"c": [
+"US",
+"CA",
+"MX",
+"CO",
+"BR",
+"CR",
+"PA",
+"GT",
+"SV",
+"HN",
+"PR",
+"DO",
+"CL",
+"AR",
+"PE",
+"EC"
+]
+}
+],
+"items": 348,
+"categories": 48,
+"combos": 55
+},
+{
+"k": "upscale-and-fine-dining",
+"n": "Upscale bistro, contemporary and chef-driven dining",
+"s": [
+{
+"k": "contemporary-bistro-and-cocina-de-autor",
+"n": "Contemporary bistro and chef-driven restaurant",
+"d": "Short seasonal menu, shared plates, handmade pasta and a tasting menu.",
+"c": [
+"CO",
+"MX",
+"BR",
+"US",
+"PE",
+"CL",
+"AR",
+"EC",
+"PA",
+"CA",
+"GT",
+"CR",
+"SV",
+"HN",
+"NI",
+"VE",
+"BO",
+"PY",
+"UY",
+"DO",
+"PR"
+]
+}
+],
+"items": 81,
+"categories": 8,
+"combos": 3
+},
+{
+"k": "vegetarian-vegan-and-healthy",
+"n": "Salads, healthy bowls, vegetarian and vegan",
+"s": [
+{
+"k": "marmitaria-fit-and-meal-prep",
+"n": "Fit kitchen and meal prep",
+"d": "Fit plates, low carb meals and protein snacks to take home or freeze",
+"c": [
+"BR",
+"US",
+"CA",
+"CO",
+"MX",
+"CL",
+"PE",
+"AR"
+]
+},
+{
+"k": "restaurante-vegetariano-y-vegano",
+"n": "Vegetarian and vegan restaurant",
+"d": "Vegetarian daily lunch, plant-based mains, veggie burgers, soups and vegan desserts.",
+"c": [
+"CO",
+"MX",
+"BR",
+"US",
+"PE",
+"CL",
+"AR",
+"EC",
+"PA",
+"CA",
+"GT",
+"CR",
+"SV",
+"HN",
+"NI",
+"VE",
+"BO",
+"PY",
+"UY",
+"DO",
+"PR"
+]
+},
+{
+"k": "salad-and-grain-bowl-bar",
+"n": "Salad and grain bowl bar",
+"d": "Build your own salad or bowl, house salads, wraps, soups and juices.",
+"c": [
+"CO",
+"MX",
+"BR",
+"US",
+"PE",
+"CL",
+"AR",
+"EC",
+"PA",
+"CA",
+"GT",
+"CR",
+"SV",
+"HN",
+"NI",
+"VE",
+"BO",
+"PY",
+"UY",
+"DO",
+"PR"
+]
+}
+],
+"items": 178,
+"categories": 19,
+"combos": 14
+},
+{
+"k": "vietnamese-thai-korean",
+"n": "Vietnamese, Thai, Korean and Filipino food",
+"s": [
+{
+"k": "banh-mi-and-vietnamese-cafe",
+"n": "Banh mi shop and Vietnamese café",
+"d": "Banh mi on fresh baguettes, rolls, bao, Vietnamese coffee and boba.",
+"c": [
+"US",
+"CA",
+"MX"
+]
+},
+{
+"k": "filipino-turo-turo-and-takeout",
+"n": "Filipino turo-turo, grill and takeout",
+"d": "Filipino stews on a steam table over rice, plus grill, lumpia, pancit, all-day silogs and desserts.",
+"c": [
+"US",
+"CA"
+]
+},
+{
+"k": "korean-bbq-and-bibimbap-house",
+"n": "Korean BBQ and bibimbap house",
+"d": "Table grilled meats, bibimbap, soft tofu stews and Korean noodles.",
+"c": [
+"US",
+"CA",
+"MX",
+"BR"
+]
+},
+{
+"k": "korean-fried-chicken-and-street-food",
+"n": "Korean fried chicken, tteokbokki & corn dogs",
+"d": "Crispy chicken with Korean sauces, corn dogs, tteokbokki and kimbap",
+"c": [
+"US",
+"CA",
+"MX",
+"BR",
+"CO",
+"PE",
+"CL",
+"AR"
+]
+},
+{
+"k": "pan-asian-and-asian-fusion",
+"n": "Pan-Asian and Asian fusion (wok, curries, rolls)",
+"d": "Wok dishes, rice, noodles, curries, dumplings and rolls with flavors from across Asia.",
+"c": [
+"US",
+"CA",
+"CO"
+]
+},
+{
+"k": "thai-restaurant-and-takeout",
+"n": "Thai restaurant and takeout",
+"d": "Thai cooking: pad thai, coconut curries, tom yum and wok stir fries",
+"c": [
+"US",
+"CA",
+"MX",
+"BR",
+"CO",
+"CL",
+"PE",
+"AR",
+"PA",
+"CR"
+]
+},
+{
+"k": "vietnamese-pho-and-noodle-shop",
+"n": "Pho and noodle house",
+"d": "Vietnamese pho soups, vermicelli bowls, rice plates and rolls",
+"c": [
+"US",
+"CA",
+"MX",
+"BR",
+"CO"
+]
+},
+{
+"k": "korean-corn-dog-shop",
+"n": "Korean corn dog shop",
+"d": "Rice-batter Korean corn dogs on a stick: sausage, half-and-half or all-mozzarella, rolled in potato, spicy chips, ramen or rice puffs, sugared and sauced; plus tteokbokki, mochi donuts and boba.",
+"c": [
+"US",
+"CA"
+]
+}
+],
+"items": 509,
+"categories": 40,
+"combos": 45
+},
+{
+"k": "world-cuisines",
+"n": "World cuisines",
+"s": [
+{
+"k": "eastern-european-kitchen",
+"n": "Polish, Ukrainian and Russian kitchen",
+"d": "Pierogi, borscht, cabbage rolls and hearty Eastern European plates.",
+"c": [
+"US",
+"CA"
+]
+},
+{
+"k": "ethiopian-and-east-african",
+"n": "Ethiopian & Eritrean restaurant",
+"d": "Injera with wats, tibs, kitfo and vegetable dishes to share.",
+"c": [
+"US",
+"CA"
+]
+},
+{
+"k": "french-bistro-and-brasserie",
+"n": "French bistro, brasserie or crêperie",
+"d": "Bistro and brasserie classics: steak frites, croque monsieur, onion soup and galettes",
+"c": [
+"US",
+"CA",
+"MX",
+"CO",
+"CL",
+"PE",
+"PA",
+"EC",
+"AR",
+"BR"
+]
+},
+{
+"k": "german-and-central-european",
+"n": "German beer hall & Central European kitchen",
+"d": "Sausages, schnitzel, pork hock, pretzels and beer, German style",
+"c": [
+"BR",
+"US",
+"CA",
+"AR",
+"CL",
+"MX",
+"VE",
+"CO",
+"PE",
+"PY"
+]
+},
+{
+"k": "jamaican-and-caribbean-takeout",
+"n": "Jamaican & Caribbean takeout",
+"d": "Jerk chicken, oxtail, curry goat, patties and homemade drinks to go.",
+"c": [
+"US",
+"CA",
+"PA",
+"CR"
+]
+},
+{
+"k": "portuguese-restaurant",
+"n": "Portuguese restaurant and churrasqueira",
+"d": "Piri-piri chicken, bacalhau, bifanas and pastéis de nata.",
+"c": [
+"US",
+"CA",
+"BR",
+"VE"
+]
+},
+{
+"k": "soul-food-and-southern-kitchen",
+"n": "Soul food & Southern kitchen",
+"d": "Home-style plates of fried chicken, catfish, smothered meats and sides",
+"c": [
+"US",
+"CA"
+]
+},
+{
+"k": "spanish-restaurant-and-tapas",
+"n": "Spanish restaurant and tapas bar",
+"d": "Tapas and shared plates, paellas, cured ham, croquettes and sangria",
+"c": [
+"US",
+"CA",
+"MX",
+"AR",
+"UY",
+"CL",
+"BR",
+"CO",
+"PE",
+"PA",
+"PR",
+"DO",
+"VE"
+]
+},
+{
+"k": "west-african-kitchen",
+"n": "West African kitchen",
+"d": "West African cooking: jollof, suya, thieboudienne, fufu and soups",
+"c": [
+"US",
+"CA"
+]
+},
+{
+"k": "hawaiian-plate-lunch",
+"n": "Hawaiian plate lunch",
+"d": "Island plate lunches: BBQ chicken, kalbi, katsu, kalua pork and loco moco with scoops of rice and mac salad, plus Spam musubi, saimin and poke.",
+"c": [
+"US"
+]
+}
+],
+"items": 715,
+"categories": 56,
+"combos": 43
+}
+]
+},
+{
+"k": "services",
+"n": "Services",
+"s": [
+{
+"k": "beauty",
+"n": "Beauty",
+"s": [
+{
+"k": "peluqueria",
+"n": "Hair salon",
+"cats": [
+"Cuts",
+"Men's grooming",
+"Color",
+"Highlights & lightening",
+"Smoothing & straightening",
+"Treatments",
+"Styling & blowouts",
+"Bridal & events"
+],
+"services": 24
+},
+{
+"k": "barberia",
+"n": "Barbershop",
+"cats": [
+"Haircuts",
+"Beard & shaves",
+"Combos",
+"Color",
+"Treatments",
+"Facials",
+"Waxing",
+"Hands & feet"
+],
+"services": 18
+},
+{
+"k": "unisex",
+"n": "Unisex hair & beauty salon",
+"cats": [
+"Cuts",
+"Beard & shave",
+"Color",
+"Styling & treatments",
+"Hands & feet",
+"Brows & makeup"
+],
+"services": 22
+},
+{
+"k": "unas",
+"n": "Nail salon",
+"cats": [
+"Manicure",
+"Pedicure",
+"Acrylic and nail enhancements",
+"Nail art",
+"Removals and repairs",
+"Hand and foot spa",
+"Brows and lashes"
+],
+"services": 19
+},
+{
+"k": "cejas-pestanas",
+"n": "Brows and lashes",
+"cats": [
+"Brows",
+"Lashes",
+"Facial hair removal",
+"Micropigmentation"
+],
+"services": 13
+},
+{
+"k": "eyebrow-threading",
+"n": "Eyebrow threading",
+"cats": [
+"Threading",
+"Brow tinting"
+],
+"services": 8
+},
+{
+"k": "estetica",
+"n": "Aesthetics clinic / facial & body skincare",
+"cats": [
+"Facials",
+"Body & contouring"
+],
+"services": 18
+},
+{
+"k": "masajes",
+"n": "Massage / Massage spa",
+"cats": [
+"Relaxation massages",
+"Eastern massages",
+"Therapeutic massages",
+"Body treatments",
+"Couples & spa packages"
+],
+"services": 12
+},
+{
+"k": "depilacion",
+"n": "Hair removal",
+"cats": [
+"Waxing",
+"Sugaring",
+"Threading",
+"Laser hair removal",
+"Brows",
+"Packages and full body",
+"Skin care"
+],
+"services": 14
+},
+{
+"k": "maquillaje",
+"n": "Professional makeup",
+"cats": [
+"Event makeup",
+"Bridal",
+"Editorial, on-camera & creative",
+"Lessons & training"
+],
+"services": 20
+},
+{
+"k": "permanent-makeup",
+"n": "Permanent makeup",
+"cats": [
+"Brows",
+"Eyes",
+"Lips",
+"Touch-ups",
+"Removal"
+],
+"services": 8
+},
+{
+"k": "tatuajes",
+"n": "Tattoo studio",
+"cats": [
+"Tattoos",
+"Piercing",
+"Booking and design"
+],
+"services": 13
+},
+{
+"k": "body-piercing",
+"n": "Body piercing",
+"cats": [
+"Ear",
+"Facial",
+"Body",
+"Jewelry"
+],
+"services": 9
+},
+{
+"k": "bronceado",
+"n": "Tanning / Spray tan",
+"cats": [
+"Spray tanning (airbrush)",
+"Tanning beds & light therapy",
+"Memberships & session packages",
+"Prep & aftercare",
+"Bridal & events",
+"Mobile / at-home"
+],
+"services": 14
+},
+{
+"k": "spa",
+"n": "Spa / Wellness center",
+"cats": [
+"Massages",
+"Rituals & spa experiences",
+"Body treatments",
+"Facials",
+"Hydrotherapy & circuit",
+"Hand & foot spa"
+],
+"services": 16
+},
+{
+"k": "med-spa",
+"n": "Medical spa",
+"cats": [
+"Neurotoxin (wrinkle relaxer)",
+"Dermal fillers",
+"Skin treatments",
+"Laser"
+],
+"services": 7
+},
+{
+"k": "blowout-bars",
+"n": "Blow dry bar",
+"cats": [
+"Blowout",
+"Event styling",
+"Treatments"
+],
+"services": 6
+},
+{
+"k": "hair-braiding",
+"n": "Hair braiding",
+"cats": [
+"Box braids",
+"Knotless braids",
+"Cornrows",
+"Twists",
+"Locs"
+],
+"services": 7
+},
+{
+"k": "podologia",
+"n": "Podiatry (foot care)",
+"cats": [
+"Routine & medical foot care",
+"Nail treatments",
+"Skin & foot lesions",
+"Biomechanics & orthotics",
+"Specialty & medical care"
+],
+"services": 15
+}
+]
+},
+{
+"k": "fitness",
+"n": "Fitness",
+"s": [
+{
+"k": "gym",
+"n": "Gym / Fitness center",
+"cats": [
+"Day passes & guests",
+"Personal training",
+"Group fitness classes",
+"Assessments & orientation",
+"Amenities & add-ons"
+],
+"services": 13
+},
+{
+"k": "crossfit",
+"n": "CrossFit / CrossFit box",
+"cats": [
+"Group classes (WOD)",
+"On-Ramp / Fundamentals",
+"Personal training",
+"Open gym",
+"Assessments & nutrition"
+],
+"services": 8
+},
+{
+"k": "yoga",
+"n": "Yoga / Yoga studio",
+"cats": [
+"Vinyasa & flow",
+"Hot yoga",
+"Sculpt & power yoga",
+"Yin & restorative",
+"Private sessions & workshops"
+],
+"services": 10
+},
+{
+"k": "pilates",
+"n": "Pilates (mat & reformer)",
+"cats": [
+"Reformer",
+"Mat & props",
+"Fusion & recovery",
+"Privates & duets"
+],
+"services": 8
+},
+{
+"k": "barre",
+"n": "Barre",
+"cats": [
+"Classic & signature",
+"Express & formats",
+"Stretch & recovery",
+"Privates & groups"
+],
+"services": 6
+},
+{
+"k": "bootcamp",
+"n": "Bootcamp / HIIT studio",
+"cats": [
+"Bootcamp classes",
+"HIIT classes",
+"Personal training",
+"Assessments & goals",
+"On-demand / virtual"
+],
+"services": 8
+},
+{
+"k": "boxing-kickboxing",
+"n": "Boxing & kickboxing gym",
+"cats": [
+"Boxing classes",
+"Kickboxing classes",
+"Personal training / pad work",
+"Fundamentals & intro",
+"Open gym / sparring"
+],
+"services": 7
+},
+{
+"k": "martial-arts-schools",
+"n": "Martial arts school",
+"cats": [
+"Group classes",
+"Private & semi-private lessons",
+"Intros, assessments & belt tests",
+"Kids & family programs"
+],
+"services": 9
+},
+{
+"k": "indoor-cycling",
+"n": "Indoor cycling (spin)",
+"cats": [
+"Signature rides",
+"Express & strength",
+"Events & privates"
+],
+"services": 6
+},
+{
+"k": "dance-fitness",
+"n": "Dance fitness (Zumba, dance cardio)",
+"cats": [
+"Dance cardio",
+"Jazzercise & dance aerobics",
+"Events & privates"
+],
+"services": 6
+},
+{
+"k": "climbing-gyms",
+"n": "Climbing gym",
+"cats": [
+"Day passes & drop-ins",
+"Classes & instruction",
+"Private coaching & personal training",
+"Assessments & certifications"
+],
+"services": 9
+},
+{
+"k": "personal-training",
+"n": "Personal training",
+"cats": [
+"One-on-one sessions",
+"Semi-private & small group",
+"Packages & memberships",
+"Add-ons"
+],
+"services": 8
+}
+]
+},
+{
+"k": "kids-classes",
+"n": "Kids & classes",
+"s": [
+{
+"k": "tutoring",
+"n": "Tutoring & test prep",
+"cats": [
+"Hourly / by subject",
+"Monthly center programs",
+"Test prep",
+"Add-ons"
+],
+"services": 7
+},
+{
+"k": "music-lessons",
+"n": "Music lessons",
+"cats": [
+"Weekly private lessons",
+"Band & group programs",
+"Add-ons"
+],
+"services": 8
+},
+{
+"k": "swim-schools",
+"n": "Swim school",
+"cats": [
+"Group lessons",
+"Private & semi-private lessons",
+"Baby & parent-child classes",
+"Adult lessons & assessments"
+],
+"services": 8
+},
+{
+"k": "swim-team",
+"n": "Competitive swim team",
+"cats": [
+"Pre-team / developmental",
+"Age-group (competitive)",
+"Senior / national",
+"Extras & evaluations"
+],
+"services": 5
+},
+{
+"k": "gymnastics",
+"n": "Kids gymnastics",
+"cats": [
+"Preschool gymnastics",
+"Recreational gymnastics",
+"Tumbling",
+"Ninja & parkour",
+"Gymnastics team",
+"Events & extras"
+],
+"services": 9
+},
+{
+"k": "cheer",
+"n": "Cheerleading",
+"cats": [
+"Recreational cheer",
+"Tumbling",
+"All-star team (competitive)",
+"Extras & events"
+],
+"services": 8
+},
+{
+"k": "kids-art",
+"n": "Kids art classes",
+"cats": [
+"Drawing",
+"Painting & mixed media",
+"Preschool art",
+"Teen studio",
+"Drop-in, workshops & camps"
+],
+"services": 8
+},
+{
+"k": "kids-coding",
+"n": "Kids coding classes",
+"cats": [
+"Coding",
+"Robotics & STEM",
+"Online / 1:1",
+"Camps",
+"Extras & trial"
+],
+"services": 6
+},
+{
+"k": "kids-sports",
+"n": "Kids sports academy",
+"cats": [
+"Soccer",
+"Basketball",
+"Multi-sport",
+"Leagues & seasons",
+"Camps"
+],
+"services": 7
+},
+{
+"k": "after-school",
+"n": "After-school program",
+"cats": [
+"After-school care",
+"Before-school care",
+"Before & after",
+"Enrichment",
+"Extras & fees"
+],
+"services": 7
+}
+]
+},
+{
+"k": "home-services",
+"n": "Home services",
+"s": [
+{
+"k": "plomeria",
+"n": "Plumbing",
+"cats": [
+"Emergency services",
+"Drains & sewer",
+"Repairs",
+"Installations",
+"Water heaters",
+"Pipework & gas lines",
+"Labor & service fees"
+],
+"services": 30
+},
+{
+"k": "electricidad",
+"n": "Electrical",
+"cats": [
+"Diagnosis & troubleshooting",
+"Outlets, switches & devices",
+"Lights, fans & fixtures",
+"Panel, breakers & protection",
+"Wiring, circuits & EV charging",
+"Smart home & low-voltage",
+"Inspections & permits",
+"Hourly & day rates"
+],
+"services": 23
+},
+{
+"k": "hvac",
+"n": "HVAC",
+"cats": [
+"Service calls & diagnostics",
+"Tune-ups & maintenance",
+"Repairs",
+"Installations"
+],
+"services": 11
+},
+{
+"k": "roofing",
+"n": "Roofing",
+"cats": [
+"Roof replacement",
+"Repairs",
+"Installation & materials",
+"Maintenance & inspections",
+"Time-based labour"
+],
+"services": 25
+},
+{
+"k": "painting",
+"n": "House painting",
+"cats": [
+"Interior painting",
+"Exterior painting",
+"Prep & repairs",
+"Special finishes",
+"Time-based labour"
+],
+"services": 26
+},
+{
+"k": "handyman",
+"n": "Handyman",
+"cats": [
+"Hourly / time & materials",
+"Electrical",
+"Mounting & assembly",
+"Doors, locks & finish",
+"Minor plumbing"
+],
+"services": 16
+},
+{
+"k": "cerrajeria",
+"n": "Locksmith",
+"cats": [
+"Lockouts & emergencies",
+"Key copying & car keys",
+"Lock installation & replacement",
+"Rekeying & security",
+"Repair & maintenance"
+],
+"services": 19
+},
+{
+"k": "fumigacion",
+"n": "Pest control",
+"cats": [
+"Inspection",
+"By pest type",
+"Residential",
+"Business & contracts"
+],
+"services": 12
+},
+{
+"k": "jardineria",
+"n": "Gardening",
+"cats": [
+"Maintenance",
+"Pruning & tree care",
+"Lawn & plant treatments",
+"Installation & design",
+"Time-based labour"
+],
+"services": 23
+},
+{
+"k": "mudanzas",
+"n": "Moving",
+"cats": [
+"Moves",
+"Crew & labor",
+"Add-on services"
+],
+"services": 14
+},
+{
+"k": "carpinteria",
+"n": "Carpentry & woodworking",
+"cats": [
+"Custom closets & storage",
+"Kitchen cabinets & cabinetry",
+"Custom furniture & built-ins",
+"Doors & trim carpentry",
+"Furniture repair & restoration",
+"Refinishing & finishing"
+],
+"services": 17
+},
+{
+"k": "herreria",
+"n": "Ironwork / Metalwork",
+"cats": [
+"Ornamental & security fences",
+"Driveway & pedestrian gates",
+"Railings, handrails & stairs",
+"Iron & steel doors",
+"Repair, welding & maintenance"
+],
+"services": 14
+},
+{
+"k": "vidrieria",
+"n": "Glazier / glass shop",
+"cats": [
+"Repairs & replacements",
+"Shower enclosures & tempered glass",
+"Storefront & commercial glass",
+"Cut glass & mirrors",
+"Special glasswork"
+],
+"services": 16
+},
+{
+"k": "flooring-tile",
+"n": "Flooring and tile installation",
+"cats": [
+"Tile installation",
+"Other flooring",
+"Subfloor & prep",
+"Repairs",
+"Time-based labour"
+],
+"services": 29
+},
+{
+"k": "concrete-masonry",
+"n": "Concrete & Masonry",
+"cats": [
+"Driveways & slabs",
+"Patios & flatwork",
+"Steps & walkways",
+"Concrete repair & finishing",
+"Brick & masonry repair"
+],
+"services": 28
+},
+{
+"k": "garage-door",
+"n": "Garage Door",
+"cats": [
+"Repairs",
+"Installations",
+"Maintenance",
+"Emergency / after-hours"
+],
+"services": 10
+},
+{
+"k": "gutters",
+"n": "Gutters (cleaning, install & repair)",
+"cats": [
+"Cleaning",
+"Downspouts & drainage",
+"Gutter guards",
+"Installation",
+"Repairs"
+],
+"services": 25
+},
+{
+"k": "pool-service",
+"n": "Pool Service",
+"cats": [
+"Weekly / recurring service",
+"Chemical-only service",
+"One-time / cleanups",
+"Equipment & repairs",
+"Opening & closing"
+],
+"services": 9
+},
+{
+"k": "solar-service",
+"n": "Solar Panel Service & Cleaning",
+"cats": [
+"Cleaning",
+"Inspection & diagnostics",
+"Repairs & service calls",
+"Bird & critter protection"
+],
+"services": 26
+}
+]
+},
+{
+"k": "cleaning",
+"n": "Cleaning",
+"s": [
+{
+"k": "house-cleaning",
+"n": "House Cleaning",
+"cats": [
+"Standard & recurring cleaning",
+"Deep cleaning",
+"Move-in / move-out",
+"Hourly cleaning",
+"Specialty cleans"
+],
+"services": 8
+},
+{
+"k": "window-cleaning",
+"n": "Window Cleaning",
+"cats": [
+"Residential cleaning",
+"Add-ons & detailing",
+"Specialty glass",
+"Commercial & storefront",
+"Recurring & maintenance"
+],
+"services": 26
+},
+{
+"k": "pressure-washing",
+"n": "Pressure washing",
+"cats": [
+"House & siding",
+"Driveways & hard surfaces",
+"Roofs & soft wash",
+"Specialty work",
+"Time-based labour"
+],
+"services": 27
+},
+{
+"k": "junk-removal",
+"n": "Junk Removal",
+"cats": [
+"Volume / truckload",
+"Per item",
+"Specialty jobs"
+],
+"services": 12
+},
+{
+"k": "lavanderia",
+"n": "Laundry & Dry Cleaning",
+"cats": [
+"Wash & fold by the pound",
+"Launder & press shirts",
+"Dry cleaning",
+"Household & bedding",
+"Leather, suede & bridal",
+"Alterations & repairs",
+"Self-service laundromat"
+],
+"services": 11
+},
+{
+"k": "tintoreria",
+"n": "Dry cleaning & laundry",
+"cats": [
+"Laundry (wash & fold)",
+"Dry cleaning",
+"Bedding & home",
+"Special garments & services"
+],
+"services": 13
+}
+]
+},
+{
+"k": "auto",
+"n": "Auto",
+"s": [
+{
+"k": "taller-mecanico",
+"n": "Auto repair shop",
+"cats": [
+"Oil change",
+"Tires & alignment",
+"Brakes",
+"Engine & transmission",
+"Electrics & battery",
+"Air conditioning",
+"Inspection & diagnosis",
+"Body & paint"
+],
+"services": 22
+},
+{
+"k": "latoneria",
+"n": "Auto Body and Paint",
+"cats": [
+"Body Work",
+"Painting",
+"Paintless Dent Repair (PDR)",
+"Detailing",
+"Collision Repair"
+],
+"services": 23
+},
+{
+"k": "electrico-automotriz",
+"n": "Auto electrical shop",
+"cats": [
+"Battery, charging and starting",
+"Electrical diagnosis",
+"Lighting",
+"Alarms, security and remote start",
+"Comfort, audio and accessories",
+"Air conditioning and climate",
+"Electronics and programming",
+"General electrical"
+],
+"services": 24
+},
+{
+"k": "lavado-autos",
+"n": "Mobile auto detailing",
+"cats": [
+"Wash",
+"Detailing",
+"Protection & coatings"
+],
+"services": 17
+},
+{
+"k": "lavadero",
+"n": "Car wash & auto detailing",
+"cats": [
+"Wash",
+"Detailing",
+"Protection & coatings",
+"Specialty vehicles"
+],
+"services": 18
+},
+{
+"k": "montallantas",
+"n": "Tire shop",
+"cats": [
+"Flat tire repair",
+"Mounting & balancing",
+"Wheel alignment",
+"Tire sales",
+"Wheels & rims",
+"Additional services",
+"Mobile & roadside"
+],
+"services": 14
+},
+{
+"k": "taller-motos",
+"n": "Motorcycle repair shop",
+"cats": [
+"Maintenance",
+"Engine & tune-up",
+"Brakes",
+"Tires & drivetrain",
+"Suspension & forks",
+"Electrical system",
+"Detailing & seasonal"
+],
+"services": 19
+},
+{
+"k": "bicicleteria",
+"n": "Bike shop & repair workshop",
+"cats": [
+"Maintenance",
+"Wheels & tires",
+"Brakes",
+"Drivetrain",
+"Suspension",
+"Assembly & wash",
+"Bike fitting"
+],
+"services": 20
+}
+]
+},
+{
+"k": "repairs",
+"n": "Repairs",
+"s": [
+{
+"k": "celulares",
+"n": "Phone repair shop",
+"cats": [
+"Diagnosis",
+"Screen",
+"Battery & charging",
+"Camera, audio & signal",
+"Logic board & water damage",
+"Software & unlocking",
+"Accessories & fitting"
+],
+"services": 20
+},
+{
+"k": "computadores",
+"n": "Computer & laptop repair shop",
+"cats": [
+"Diagnosis",
+"Tune-up & maintenance",
+"Software & OS",
+"Drives & memory",
+"Laptop repair",
+"Board & data",
+"Builds & on-site"
+],
+"services": 20
+},
+{
+"k": "electrodomesticos",
+"n": "Appliance repair",
+"cats": [
+"Service call and diagnosis",
+"Washers and dryers",
+"Refrigerators, freezers and ice makers",
+"Ranges, ovens, cooktops and microwaves",
+"Dishwashers and disposals",
+"Small appliances"
+],
+"services": 19
+},
+{
+"k": "zapateria",
+"n": "Shoe repair",
+"cats": [
+"Repair & resoling",
+"Cleaning & shine",
+"Color & restoration",
+"Fit & comfort",
+"Bags & leather goods"
+],
+"services": 23
+},
+{
+"k": "sastreria",
+"n": "Tailoring & clothing alterations",
+"cats": [
+"Hems",
+"Fit adjustments",
+"Zippers & repairs",
+"Made-to-measure",
+"Bridal & formal"
+],
+"services": 17
+},
+{
+"k": "relojeria",
+"n": "Watch repair",
+"cats": [
+"Counter services",
+"Straps and bracelets",
+"Movement service",
+"Water resistance",
+"Smartwatches",
+"Wall and floor clocks",
+"Cosmetic and restoration"
+],
+"services": 15
+},
+{
+"k": "tapiceria",
+"n": "Upholstery",
+"cats": [
+"Furniture & home",
+"Commercial / hospitality",
+"Automotive",
+"Marine / boat",
+"Washing & cleaning"
+],
+"services": 29
+}
+]
+},
+{
+"k": "pets",
+"n": "Pets",
+"s": [
+{
+"k": "veterinaria",
+"n": "Veterinary clinic",
+"cats": [
+"Office visit",
+"Emergency",
+"Vaccination",
+"Deworming & parasite control",
+"Surgery",
+"Hospitalization",
+"Laboratory",
+"Diagnostic imaging"
+],
+"services": 16
+},
+{
+"k": "peluqueria-canina",
+"n": "Dog grooming / Pet spa",
+"cats": [
+"Bath",
+"Cut & groom",
+"De-shedding & coat",
+"Spa & treatments",
+"Add-ons",
+"Cats",
+"Home / mobile service"
+],
+"services": 20
+},
+{
+"k": "dog-daycare",
+"n": "Dog daycare & boarding",
+"cats": [
+"Daycare",
+"Boarding",
+"Packages & memberships",
+"Add-ons",
+"Bath & grooming"
+],
+"services": 9
+},
+{
+"k": "dog-training",
+"n": "Dog training",
+"cats": [
+"Group classes",
+"Private lessons",
+"Intensive programs",
+"Add-ons"
+],
+"services": 12
+},
+{
+"k": "pet-sitting",
+"n": "Dog walking & pet sitting",
+"cats": [
+"Dog walks",
+"Drop-in visits",
+"Overnight care",
+"Packages & recurring plans",
+"Add-ons"
+],
+"services": 7
+}
+]
+},
+{
+"k": "more",
+"n": "More services",
+"s": [
+{
+"k": "coworking",
+"n": "Coworking / Shared office",
+"cats": [
+"Day & drop-in passes",
+"Desks & workstations",
+"Meeting & conference rooms",
+"Private offices",
+"Virtual services & events"
+],
+"services": 4
+},
+{
+"k": "monthly-membership-generic",
+"n": "Monthly membership (generic template)",
+"cats": [
+"Day passes & single visits",
+"Add-ons & upgrades"
+],
+"services": 3
+}
+]
+}
+]
+},
+{
+"k": "grocery",
+"n": "Grocery & corner stores",
+"s": [
+{
+"k": "bodega",
+"n": "Bodega",
+"s": []
+},
+{
+"k": "corner-store",
+"n": "Corner store",
+"s": []
+},
+{
+"k": "farmers-market",
+"n": "Farmers market",
+"s": []
+},
+{
+"k": "bakery",
+"n": "Bakery",
+"s": []
+},
+{
+"k": "butcher",
+"n": "Butcher",
+"s": []
+},
+{
+"k": "deli",
+"n": "Deli",
+"s": []
+}
+]
+},
+{
+"k": "platito",
+"n": "Platito (food trucks)",
+"s": []
+}
+]
+}
