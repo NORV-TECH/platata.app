@@ -59,6 +59,15 @@ for u, h in pages.items():
             assert os.path.exists(os.path.join(HERE, href.strip("/"))), (u, href)
 for bad in ("services-prices", "services-clients", "restaurants-waiter", "restaurants-addons", "features-online"):
     assert not any(bad in h for h in pages.values()), "a screen in Spanish or pesos, or one that names Meta, is not on the site: " + bad
+# INDUSTRY-RATES-1: every page names a kind the partner portal sets rates for; every homepage has the rate line under its button
+kinds = set(json.load(io.open(os.path.join(HERE, "src", "data", "industry-kinds.json"), encoding="utf-8"))["kinds"])
+for u, h in pages.items():
+    m = re.search(r'<html lang="en" data-industry="([a-z0-9-]+)">', h)
+    assert m and m.group(1) in kinds, (u, "names a kind from the portal's sheet")
+for u in [m for m in must if not m.endswith("/features/index.html")]:
+    assert '<p class="rate" data-rate hidden></p>' in pages[u], (u, "the rate line under the button")
+assert re.search(r'data-industry="barberia"', pages["/preview/services/beauty/barberia/index.html"])
+assert re.search(r'data-industry="food-truck"', pages["/preview/platito/index.html"])
 # Firebase hosts it (Monti, 1 Dec 2026: "Everything has to go to Firebase")
 fb = json.load(io.open(os.path.join(HERE, "firebase.json"), encoding="utf-8"))["hosting"]
 assert fb["site"] == "platata-web" and fb["public"] == "." and "src/**" in fb["ignore"]

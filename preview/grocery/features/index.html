@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en">
+<html lang="en" data-industry="grocery">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
@@ -30,6 +30,8 @@
 }
 * { box-sizing: border-box; }
 [hidden] { display: none !important; }
+.rate { margin: 0; font-size: 15px; font-weight: 700; color: var(--ink2); }
+.rate b { color: var(--ink); }
 /* a partner's address: Platata's own door stays hidden until brand.js has the partner (never a flash of Download) */
 .partner-host [data-door="download"], .partner-host [data-root-only] { visibility: hidden; }
 html, body { margin: 0; background: var(--bg); }

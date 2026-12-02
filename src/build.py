@@ -21,6 +21,33 @@ DATA = os.path.join(HERE, "src", "data")
 BASE = "/preview"
 CATALOG = json.load(io.open(os.path.join(DATA, "catalog.json"), encoding="utf-8"))["types"]
 PLAY = "https://play.google.com/store/apps/details?id=tata.fijando.su.plata"
+# INDUSTRY-RATES-1 (Monti, 2 Dec 2026: "The rate always should show everywhere ... services, different rates"): every page names the
+# kind of business it is about (one of the partner portal's kinds); brand.js shows that partner's rate for it (Platata Processing's
+# on platata.app), read from /api/brand. A sub-kind that is a kind in the portal's sheet is itself; otherwise its kind's default.
+KINDS = set(json.load(io.open(os.path.join(DATA, "industry-kinds.json"), encoding="utf-8"))["kinds"])
+R_KIND = {"cafes-and-coffee-shops": "coffee", "boba-and-bubble-tea": "coffee", "ice-cream-acai-and-juices": "coffee", "desserts-and-sweets": "coffee",
+          "drink-shops": "coffee", "bakeries-and-panaderias": "coffee", "bars-cantinas-and-botequins": "bar", "burgers": "quick-service",
+          "hot-dogs-and-street-fast-food": "quick-service", "chicken-and-rotisserie": "quick-service", "pizza-and-italian": "quick-service",
+          "tacos-and-mexican": "quick-service", "sandwiches-and-delis": "quick-service", "arepas-empanadas-and-pupusas": "quick-service"}
+S_KIND = {"beauty": "peluqueria", "fitness": "gym", "kids-classes": "tutoring", "home-services": "handyman", "cleaning": "house-cleaning",
+          "auto": "taller-mecanico", "repairs": "celulares", "pets": "veterinaria", "more": "gym"}
+G_KIND = {"bodega": "bodega", "corner-store": "bodega", "farmers-market": "farmers-market", "bakery": "bakery", "butcher": "butcher", "deli": "deli"}
+
+
+def industry_for(path):
+    t = path[0] if path else ""
+    kind = path[1] if len(path) > 1 else ""
+    if t == "services":
+        if len(path) > 2 and path[2] in KINDS:
+            return path[2]
+        return S_KIND.get(kind, "peluqueria")
+    if t == "restaurants":
+        return R_KIND.get(kind, "restaurant")
+    if t == "grocery":
+        return G_KIND.get(kind, "grocery")
+    if t == "platito":
+        return "food-truck"
+    return "restaurant"
 
 TYPE = {  # the four business types: the word for one business, a short line, the three real screens, the features worth showing
     "restaurants": {"noun": "restaurant", "title": "Restaurants", "line": "Take orders at the table or the counter, send them to the kitchen, and get paid.",
@@ -82,7 +109,8 @@ class Site:
         help_line = '<span data-brand="help" hidden></span>'
         doc = TEMPLATE
         for k, v in dict(title=e(title), desc=e(desc), home=self.root + "/", logo_extra=powered, nav=nav, door=self.door(), crumbs=cr,
-                         body=body, name='<span data-brand="name">Platata</span>', help=help_line, privacy="/en/privacy/", base=BASE).items():
+                         body=body, name='<span data-brand="name">Platata</span>', help=help_line, privacy="/en/privacy/", base=BASE,
+                         industry=industry_for(path)).items():
             doc = doc.replace("@@%s@@" % k, v)
         f = os.path.join(OUT, *path, "index.html")
         os.makedirs(os.path.dirname(f), exist_ok=True)
@@ -102,6 +130,9 @@ class Site:
             '<a class="card" href="%s"><b>%s</b>%s<span class="go" aria-hidden="true">›</span></a>' % (u, e(n), '<span>%s</span>' % e(d) if d else "")
             for n, d, u in items)
 
+    def rate_slot(self):
+        return '<p class="rate" data-rate hidden></p>'
+
     def cta(self, line):
         what = ('<span data-door="download">Download Platata and start today.</span>'
                 '<span data-door="apply" hidden>Apply, and once you\'re approved, download Platata and start.</span>')
@@ -113,17 +144,17 @@ class Site:
     # ── the pages ───────────────────────────────────────────────────────────────────
     def home(self):
         lead = 'Run your business from your phone<span data-brand="with" hidden></span>.'
-        body = ('<section class="hero"><div class="left"><h1>%s</h1><p class="say">The register on your counter. The business in your pocket.</p>'
-                '<div class="row">%s</div></div><div class="stage" aria-hidden="true"><div class="reg"><img src="/img/coming/register.webp" alt=""></div>'
-                '<div class="ph"><img class="light" src="/img/coming/workspace-light.webp" alt=""><img class="dark" src="/img/coming/workspace-dark.webp" alt=""></div></div></section>'
-                % (lead, self.door()))
+        body = (('<section class="hero"><div class="left"><h1>%s</h1><p class="say">The register on your counter. The business in your pocket.</p>'
+                 '<div class="row">%s</div>' % (lead, self.door())) + self.rate_slot() +
+                '</div><div class="stage" aria-hidden="true"><div class="reg"><img src="/img/coming/register.webp" alt=""></div>'
+                '<div class="ph"><img class="light" src="/img/coming/workspace-light.webp" alt=""><img class="dark" src="/img/coming/workspace-dark.webp" alt=""></div></div></section>')
         body += '<h2 class="sec">What kind of business is yours?</h2>' + self.cards([(TYPE[k]["title"], TYPE[k]["line"], self.url(k)) for k in TYPE])
         body += self.why("business") + self.cta("Start your business on Platata.")
         self.page([], "Platata", "Run your business from your phone.", body)
 
     def type_page(self, t):
         tk = t["k"]; T = TYPE[tk]
-        body = '<section class="top"><div><h1>Platata for %s</h1><p class="say">%s</p>%s</div></section>' % (e(T["title"].lower()), e(T["line"]), self.door())
+        body = ('<section class="top"><div><h1>Platata for %s</h1><p class="say">%s</p>%s' + self.rate_slot() + '</div></section>') % (e(T["title"].lower()), e(T["line"]), self.door())
         body += self.phones(T["shots"]) + self.why(T["noun"])
         if t["s"]:
             items = []
@@ -144,7 +175,7 @@ class Site:
             say = "Pick what you do. Your list of services comes ready, with prices you can change."
         else:
             say = T["line"]
-        body = '<section class="top"><div><p class="eyebrow">Platata for</p><h1>%s</h1><p class="say">%s</p>%s</div></section>' % (e(k["n"]), e(say), self.door())
+        body = ('<section class="top"><div><p class="eyebrow">Platata for</p><h1>%s</h1><p class="say">%s</p>%s' + self.rate_slot() + '</div></section>') % (e(k["n"]), e(say), self.door())
         if k["s"]:
             items = [(x["n"], x.get("d") or (", ".join(x.get("cats", [])[:3])), self.url(tk, k["k"], x["k"])) for x in k["s"]]
             body += '<h2 class="sec">%s</h2>' % ("Which one is yours?") + self.cards(items)
@@ -159,7 +190,7 @@ class Site:
         else:
             say = "Your list of services comes ready%s." % (": " + ", ".join(x["cats"][:5]) if x.get("cats") else "")
             ready = "%s ready to sell, each with a price you set." % plural(x.get("services", 0), "service", "services") if x.get("services") else ""
-        body = '<section class="top"><div><p class="eyebrow">Platata for</p><h1>%s</h1><p class="say">%s</p>%s</div></section>' % (e(x["n"]), e(say), self.door())
+        body = ('<section class="top"><div><p class="eyebrow">Platata for</p><h1>%s</h1><p class="say">%s</p>%s' + self.rate_slot() + '</div></section>') % (e(x["n"]), e(say), self.door())
         if ready:
             body += '<p class="ready">%s</p>' % e(ready)
         body += self.phones(T["shots"]) + self.why(T["noun"]) + self.features_link(tk) + self.cta("Open yours with Platata.")

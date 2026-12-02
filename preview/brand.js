@@ -4,6 +4,8 @@
    the partner is read from the database (GET /api/brand?site=<name>, Platata_partners), and the page shows "powered by <name>", its
    phone and help line, and Apply instead of Download. No partner list lives in the website.
    On a preview address (Firebase's *.web.app, or this computer) ?partner=<name> shows that partner's copy; ?partner= clears it.
+   Every page also shows the card rate for its kind of business (data-industry), from the partner's "Your rates" in the partner portal,
+   or Platata Processing's on platata.app (INDUSTRY-RATES-1).
    Loaded in <head> on purpose: on a partner's address the Download button is hidden before the first paint, never flashed. */
 (function () {
   "use strict";
@@ -24,6 +26,18 @@
     return ok(s) ? s : null;
   }
 
+  /** INDUSTRY-RATES-1: the rate line for this page's kind of business: "2.5% + 15¢ in person · 2.9% + 30¢ for invoices and keyed". */
+  function rateLine(rates, slug) {
+    if (!rates || !rates.plans || !rates.assign) return "";
+    var plan = rates.assign[slug] || rates.assign.restaurant, lines = rates.plans[plan] || [];
+    return lines.map(function (l) { return l[1] + (/^in person$/i.test(l[0]) ? " in person" : " for " + String(l[0]).toLowerCase()); }).join(" · ");
+  }
+  function showRate(doc, rates) {
+    var line = rateLine(rates, doc.documentElement.getAttribute("data-industry"));
+    if (!line) return;
+    each(doc, "[data-rate]", function (e) { e.textContent = "Card rate: " + line; e.hidden = false; });
+  }
+
   function each(doc, sel, fn) { var list = doc.querySelectorAll(sel); for (var i = 0; i < list.length; i++) fn(list[i]); }
 
   /** Turn Platata's page into the partner's copy. */
@@ -36,9 +50,10 @@
     each(doc, '[data-brand="name"]', function (e) { e.textContent = name; });
     var help = [b.phone, b.help].filter(function (x) { return !!x; }).join(" · ");
     each(doc, '[data-brand="help"]', function (e) { e.textContent = help; e.hidden = !help; });
+    if (b.rates) showRate(doc, b.rates);
   }
 
-  if (typeof window !== "undefined") window.PlatataBrand = { siteFor: siteFor, fill: fill };
+  if (typeof window !== "undefined") window.PlatataBrand = { siteFor: siteFor, fill: fill, rateLine: rateLine, showRate: showRate };
   if (typeof document === "undefined" || typeof location === "undefined") return;
 
   var stored = "";
@@ -48,12 +63,17 @@
     if (q) { stored = decodeURIComponent(q[1]).toLowerCase(); if (ok(stored)) sessionStorage.setItem(KEY, stored); else sessionStorage.removeItem(KEY); }
   } catch (e) {}
   var site = siteFor(location.hostname, location.search, stored);
-  if (!site) return;
+  function whenReady(fn) { if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", fn); else fn(); }
+  if (!site) {
+    // platata.app itself: Platata Processing's rates (INDUSTRY-RATES-1); a page with no /api (a local file) simply shows no rate
+    fetch("/api/brand?site=platata").then(function (r) { return r.ok ? r.json() : null; })
+      .then(function (b) { if (b && b.rates) whenReady(function () { showRate(document, b.rates); }); }, function () {});
+    return;
+  }
 
   var root = document.documentElement;
   root.classList.add("partner-host");
   function done() { root.classList.remove("partner-host"); }
-  function whenReady(fn) { if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", fn); else fn(); }
   fetch("/api/brand?site=" + encodeURIComponent(site))
     .then(function (r) { return r.ok ? r.json() : null; })
     .then(function (b) { whenReady(function () { if (b && b.name) fill(document, b); done(); }); },
